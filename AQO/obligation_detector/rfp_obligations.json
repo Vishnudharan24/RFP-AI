@@ -1,0 +1,2565 @@
+[
+    {
+        "block_id": "78889b9f-5007-4c4a-a289-ca2e4624558a",
+        "text": "of its mission, New Jersey City University has realized its vision of becoming a",
+        "block_type": "paragraph",
+        "page": 3,
+        "section": "1.1 BACKGROUND",
+        "bbox": {
+            "x0": 107.99999999999994,
+            "y0": 302.9399999999996,
+            "x1": 522.7920000000004,
+            "y1": 314.9399999999996
+        },
+        "order": 57
+    },
+    {
+        "block_id": "af896f75-8325-4b7e-af59-f35633a84c3e",
+        "text": "promoting academically an understanding of community diversity; tapping the rich",
+        "block_type": "paragraph",
+        "page": 3,
+        "section": "1.1 BACKGROUND",
+        "bbox": {
+            "x0": 107.99999999999994,
+            "y0": 352.6199999999996,
+            "x1": 541.0344,
+            "y1": 364.6199999999996
+        },
+        "order": 60
+    },
+    {
+        "block_id": "17d1b747-3eb6-4821-b2b2-67330a4360b4",
+        "text": "employing its knowledge resources, via faculty and students and with partner",
+        "block_type": "paragraph",
+        "page": 3,
+        "section": "1.1 BACKGROUND",
+        "bbox": {
+            "x0": 107.99999999999994,
+            "y0": 385.7399999999996,
+            "x1": 516.3972000000002,
+            "y1": 397.7399999999996
+        },
+        "order": 62
+    },
+    {
+        "block_id": "64d16c6d-de56-48b5-9fb4-d700d40bdcbe",
+        "text": "awarded contract during the contract term the University reserves the right to",
+        "block_type": "paragraph",
+        "page": 4,
+        "section": "RFP# 17-023",
+        "bbox": {
+            "x0": 108.00000000000001,
+            "y0": 130.13999999999976,
+            "x1": 515.5932000000001,
+            "y1": 142.13999999999976
+        },
+        "order": 85
+    },
+    {
+        "block_id": "a46a9f82-a2ea-4d19-92fd-52063463e97b",
+        "text": "separately procure the individual requirements and subsequently requesting the",
+        "block_type": "paragraph",
+        "page": 4,
+        "section": "RFP# 17-023",
+        "bbox": {
+            "x0": 108.00000000000001,
+            "y0": 143.9399999999997,
+            "x1": 530.9520000000001,
+            "y1": 155.9399999999997
+        },
+        "order": 86
+    },
+    {
+        "block_id": "17d186a8-a705-47c1-aa58-ae674f83b33e",
+        "text": "contractor to submit a written proposal and upon approval, a purchase order will be",
+        "block_type": "paragraph",
+        "page": 4,
+        "section": "RFP# 17-023",
+        "bbox": {
+            "x0": 108.0,
+            "y0": 157.73999999999967,
+            "x1": 548.2332000000006,
+            "y1": 169.73999999999967
+        },
+        "order": 87
+    },
+    {
+        "block_id": "6a472882-4300-4eb5-bb97-0cd442a5716d",
+        "text": "issued to authorize the work.",
+        "block_type": "paragraph",
+        "page": 4,
+        "section": "RFP# 17-023",
+        "bbox": {
+            "x0": 108.00000000000001,
+            "y0": 171.53999999999962,
+            "x1": 260.61719999999997,
+            "y1": 183.53999999999962
+        },
+        "order": 88
+    },
+    {
+        "block_id": "6af1bac2-482d-43fa-bd88-7854d8378743",
+        "text": "elect to terminate the agreement by giving the other party ninety (90) days written",
+        "block_type": "paragraph",
+        "page": 4,
+        "section": "1.2.1 CONTRACT TERMS",
+        "bbox": {
+            "x0": 107.99999999999989,
+            "y0": 449.70000000000005,
+            "x1": 539.592,
+            "y1": 461.70000000000005
+        },
+        "order": 103
+    },
+    {
+        "block_id": "522573a2-b0d1-439d-ae2d-d79a6dd99958",
+        "text": "related to the overall contract, the contractor will be requested to submit a written",
+        "block_type": "paragraph",
+        "page": 4,
+        "section": "1.2.1 CONTRACT TERMS",
+        "bbox": {
+            "x0": 107.99999999999994,
+            "y0": 504.9000000000001,
+            "x1": 536.9531999999998,
+            "y1": 516.9000000000001
+        },
+        "order": 106
+    },
+    {
+        "block_id": "a01abda7-baae-4fb9-9b19-2dc3ce56ea16",
+        "text": "encouraging the participation of Small Business Enterprises (SBEs), Minority",
+        "block_type": "paragraph",
+        "page": 4,
+        "section": "1.2.2 SUPPLIER DIVERSITY",
+        "bbox": {
+            "x0": 108.0,
+            "y0": 641.8199999999999,
+            "x1": 514.9236000000002,
+            "y1": 653.8199999999999
+        },
+        "order": 114
+    },
+    {
+        "block_id": "17061beb-f928-4e75-be82-0caa6930f802",
+        "text": "New Jersey City University recognizes the importance of supplier diversity in its",
+        "block_type": "table_row",
+        "page": 4,
+        "table_index": 0,
+        "row": 0,
+        "order": 117
+    },
+    {
+        "block_id": "2b5db76e-36eb-4610-b6a8-905137bda580",
+        "text": "procurement practices. The University has a diverse student, staff and faculty",
+        "block_type": "table_row",
+        "page": 4,
+        "table_index": 0,
+        "row": 1,
+        "order": 118
+    },
+    {
+        "block_id": "37eb26f9-3fdf-4540-9c0b-61a2fcfc7dbf",
+        "text": "population. In conjunction with the University\u2019s overall commitment to diversity and",
+        "block_type": "table_row",
+        "page": 4,
+        "table_index": 0,
+        "row": 2,
+        "order": 119
+    },
+    {
+        "block_id": "4d467a0a-cd89-497f-a387-78faa363c77b",
+        "text": "inclusion, the University is committed to contracting with qualified suppliers from all",
+        "block_type": "table_row",
+        "page": 4,
+        "table_index": 0,
+        "row": 3,
+        "order": 120
+    },
+    {
+        "block_id": "b9d00dbb-0c05-4e8b-b86e-229dc320dd05",
+        "text": "parts of the business community in procuring needed goods and services. By",
+        "block_type": "table_row",
+        "page": 4,
+        "table_index": 0,
+        "row": 4,
+        "order": 121
+    },
+    {
+        "block_id": "9dd1ac9f-79b8-432c-9992-d330a51db4d6",
+        "text": "encouraging the participation of Small Business Enterprises (SBEs), Minority",
+        "block_type": "table_row",
+        "page": 4,
+        "table_index": 0,
+        "row": 5,
+        "order": 122
+    },
+    {
+        "block_id": "77318f45-2003-4ab6-9db4-2a4cf2eedfd2",
+        "text": "Business Enterprises (MBEs) and Women Business Enterprises (WBEs), collectively",
+        "block_type": "table_row",
+        "page": 4,
+        "table_index": 0,
+        "row": 6,
+        "order": 123
+    },
+    {
+        "block_id": "57538e5b-721c-4727-b8c8-bc37f6d6bf90",
+        "text": "SMWBEs, in the procurement process, the University strengthens contracting",
+        "block_type": "table_row",
+        "page": 4,
+        "table_index": 0,
+        "row": 7,
+        "order": 124
+    },
+    {
+        "block_id": "60394876-6ec9-47a3-8cf2-17a021bb982c",
+        "text": "NJCU Response to Bidders with",
+        "block_type": "paragraph",
+        "page": 5,
+        "section": "EVENT DATE",
+        "bbox": {
+            "x0": 95.4,
+            "y0": 253.26,
+            "x1": 266.8319999999999,
+            "y1": 265.26
+        },
+        "order": 134
+    },
+    {
+        "block_id": "7274fb4b-4974-4a0a-83f6-a88267eb6956",
+        "text": "advertised Addendum #1",
+        "block_type": "paragraph",
+        "page": 5,
+        "section": "EVENT DATE",
+        "bbox": {
+            "x0": 95.4,
+            "y0": 267.05999999999995,
+            "x1": 228.91199999999995,
+            "y1": 279.05999999999995
+        },
+        "order": 135
+    },
+    {
+        "block_id": "82e6fe98-3be5-45f4-a3be-f7957c3a7081",
+        "text": "or faxed to 201-200-3238.",
+        "block_type": "paragraph",
+        "page": 5,
+        "section": "1.3.1 QUESTION AND ANSWER PERIOD",
+        "bbox": {
+            "x0": 108.0,
+            "y0": 412.14,
+            "x1": 246.216,
+            "y1": 424.14
+        },
+        "order": 141
+    },
+    {
+        "block_id": "0451d398-a33b-44a1-8487-e800e5b3e86d",
+        "text": "EVENT | DATE",
+        "block_type": "table_row",
+        "page": 5,
+        "table_index": 0,
+        "row": 0,
+        "order": 154
+    },
+    {
+        "block_id": "9b6378e1-1312-45bb-b6b8-35ff8962943c",
+        "text": "RFP Issued | September 21, 2017",
+        "block_type": "table_row",
+        "page": 5,
+        "table_index": 0,
+        "row": 1,
+        "order": 155
+    },
+    {
+        "block_id": "5768c00d-b526-4998-b0f7-ec3be3fe2fde",
+        "text": "Questions Due from Bidders | September 28, 2017",
+        "block_type": "table_row",
+        "page": 5,
+        "table_index": 0,
+        "row": 2,
+        "order": 156
+    },
+    {
+        "block_id": "f0e160df-1a1f-4aa8-9af3-ee93b9dea3a2",
+        "text": "NJCU Response to Bidders with\nadvertised Addendum #1 | October 5, 2017",
+        "block_type": "table_row",
+        "page": 5,
+        "table_index": 0,
+        "row": 3,
+        "order": 157
+    },
+    {
+        "block_id": "b7c5d4fb-cb3c-4f6f-bb13-e1b33c0ed93f",
+        "text": "Bid Proposals Due | October 13, 2017, by 2:00pm",
+        "block_type": "table_row",
+        "page": 5,
+        "table_index": 0,
+        "row": 4,
+        "order": 158
+    },
+    {
+        "block_id": "90d2009e-5463-4423-b3fc-28ac5d233b98",
+        "text": "NJCU Response to Bidders with",
+        "block_type": "table_row",
+        "page": 5,
+        "table_index": 1,
+        "row": 0,
+        "order": 159
+    },
+    {
+        "block_id": "2457f01e-5958-4283-accb-5d5153237bcf",
+        "text": "advertised Addendum #1",
+        "block_type": "table_row",
+        "page": 5,
+        "table_index": 1,
+        "row": 1,
+        "order": 160
+    },
+    {
+        "block_id": "64e1e07c-fe38-47c8-ac20-13e27e8a2bc8",
+        "text": "following location:",
+        "block_type": "paragraph",
+        "page": 6,
+        "section": "RFP# 17-023",
+        "bbox": {
+            "x0": 108.00000000000011,
+            "y0": 130.13999999999976,
+            "x1": 202.77600000000015,
+            "y1": 142.13999999999976
+        },
+        "order": 167
+    },
+    {
+        "block_id": "5565db7b-05db-4509-92c3-9a3de4e0e975",
+        "text": "bearing the name of the Bidder and RFP # 17-023 clearly marked on the outside of",
+        "block_type": "paragraph",
+        "page": 6,
+        "section": "2039 J.F. Kennedy Blvd.",
+        "bbox": {
+            "x0": 108.00000000000011,
+            "y0": 315.5399999999994,
+            "x1": 547.5372000000001,
+            "y1": 328.1519999999994
+        },
+        "order": 178
+    },
+    {
+        "block_id": "ebf3e2f7-55b2-4115-a821-84560cd1f02d",
+        "text": "written addendum of instructions, if necessary, will be emailed to each Proposer.",
+        "block_type": "paragraph",
+        "page": 6,
+        "section": "1.4.1 BIDDER RESPONSIBILITY",
+        "bbox": {
+            "x0": 108.00000000000003,
+            "y0": 615.1800000000001,
+            "x1": 535.0104000000003,
+            "y1": 627.1800000000001
+        },
+        "order": 196
+    },
+    {
+        "block_id": "34f03d70-4f9d-4237-bfa5-86cb4ff9a5d0",
+        "text": "delivering such requests to the University in writing and within the time limit set forth",
+        "block_type": "paragraph",
+        "page": 6,
+        "section": "1.4.1 BIDDER RESPONSIBILITY",
+        "bbox": {
+            "x0": 108.00000000000003,
+            "y0": 642.7800000000001,
+            "x1": 552.4332000000002,
+            "y1": 654.7800000000001
+        },
+        "order": 198
+    },
+    {
+        "block_id": "777468ae-329b-4b64-8489-0b1be13c8a5b",
+        "text": "incurred by a bidder in the preparation and submittal of a bid proposal in response to",
+        "block_type": "paragraph",
+        "page": 7,
+        "section": "1.4.2 COST LIABILITY",
+        "bbox": {
+            "x0": 108.00000000000006,
+            "y0": 245.45999999999947,
+            "x1": 556.3956000000001,
+            "y1": 257.45999999999947
+        },
+        "order": 213
+    },
+    {
+        "block_id": "4f136f9b-8edf-4c89-a08f-f014125b48d5",
+        "text": "is considered public information, except as may be exempted from public disclosure",
+        "block_type": "paragraph",
+        "page": 7,
+        "section": "1.4.3 CONTENTS OF BID PROPOSAL",
+        "bbox": {
+            "x0": 108.0,
+            "y0": 319.5,
+            "x1": 552.4332,
+            "y1": 331.5
+        },
+        "order": 217
+    },
+    {
+        "block_id": "1af6818b-3bb7-479f-828b-13c78f59a39f",
+        "text": "being made to the bidder.",
+        "block_type": "paragraph",
+        "page": 7,
+        "section": "1.4.4 PRICE ALTERATION",
+        "bbox": {
+            "x0": 107.99999999999989,
+            "y0": 454.74,
+            "x1": 244.1771999999998,
+            "y1": 466.74
+        },
+        "order": 225
+    },
+    {
+        "block_id": "fcd16501-4362-46c6-b96b-ad16a258ddb8",
+        "text": "prejudiced by granting the withdrawal of the bid proposal.",
+        "block_type": "paragraph",
+        "page": 8,
+        "section": "RFP# 17-023",
+        "bbox": {
+            "x0": 108.0,
+            "y0": 102.53999999999985,
+            "x1": 411.69719999999995,
+            "y1": 114.53999999999985
+        },
+        "order": 244
+    },
+    {
+        "block_id": "3e66fe36-d040-4d6e-8840-88f03a82ad1f",
+        "text": "issue written notice to the bidder. The bidder will have five days after receipt of the",
+        "block_type": "paragraph",
+        "page": 8,
+        "section": "RFP# 17-023",
+        "bbox": {
+            "x0": 107.99999999999994,
+            "y0": 149.9399999999997,
+            "x1": 544.2732,
+            "y1": 161.9399999999997
+        },
+        "order": 247
+    },
+    {
+        "block_id": "5f6cc43a-f473-4802-9889-3d44ac8da2da",
+        "text": "notice to confirm its pricing. If the bidder fails to respond, its bid proposal shall be",
+        "block_type": "paragraph",
+        "page": 8,
+        "section": "RFP# 17-023",
+        "bbox": {
+            "x0": 107.99999999999994,
+            "y0": 163.73999999999967,
+            "x1": 536.9532000000002,
+            "y1": 175.73999999999967
+        },
+        "order": 248
+    },
+    {
+        "block_id": "41d62f2a-36fd-4886-a1c1-9388beef7ee9",
+        "text": "enable the University to unify large volumes of data from a variety of sources, perform",
+        "block_type": "paragraph",
+        "page": 9,
+        "section": "2. SCOPE OF WORK",
+        "bbox": {
+            "x0": 72.0,
+            "y0": 131.81999999999982,
+            "x1": 526.9595999999998,
+            "y1": 143.81999999999982
+        },
+        "order": 255
+    },
+    {
+        "block_id": "7e3ecfa5-e1f9-4205-8b76-85fd404f4a0f",
+        "text": "to understand the impact of programs and actions in order to allocate resources effectively",
+        "block_type": "paragraph",
+        "page": 9,
+        "section": "2. SCOPE OF WORK",
+        "bbox": {
+            "x0": 72.0,
+            "y0": 181.37999999999977,
+            "x1": 550.9211999999998,
+            "y1": 193.37999999999977
+        },
+        "order": 258
+    },
+    {
+        "block_id": "ac28da92-0b09-467c-a4e6-985f9ebbf232",
+        "text": "impeding student success.",
+        "block_type": "paragraph",
+        "page": 9,
+        "section": "2.1.2 Course-level risk analytics \u2013 From an academic administrator perspective, we seek",
+        "bbox": {
+            "x0": 108.0,
+            "y0": 503.09999999999997,
+            "x1": 249.456,
+            "y1": 515.0999999999999
+        },
+        "order": 275
+    },
+    {
+        "block_id": "ecb9ea4a-4096-46b0-8be6-6277f15214b4",
+        "text": "contributing to student persistence.",
+        "block_type": "paragraph",
+        "page": 9,
+        "section": "2.1.3 Program/initiative risk analytics \u2013 From a student success administrator perspective,",
+        "bbox": {
+            "x0": 108.0,
+            "y0": 562.74,
+            "x1": 294.21719999999993,
+            "y1": 574.74
+        },
+        "order": 278
+    },
+    {
+        "block_id": "34c38241-f905-4cb8-ad46-b4da3bf89a27",
+        "text": "the overall contract, the vendor will be requested to submit a written proposal and upon",
+        "block_type": "paragraph",
+        "page": 9,
+        "section": "2.2 ADDITIONAL WORK",
+        "bbox": {
+            "x0": 72.0,
+            "y0": 629.58,
+            "x1": 558.0755999999998,
+            "y1": 641.58
+        },
+        "order": 281
+    },
+    {
+        "block_id": "c6ef42a5-fb62-43ce-a1fd-69bf24b34348",
+        "text": "likelihood to persist into the next term, the next year (1-year persistence) and",
+        "block_type": "paragraph",
+        "page": 10,
+        "section": "3.1.1 Describe the product\u2019s ability to use the University\u2019s own data to identify a student\u2019s",
+        "bbox": {
+            "x0": 108.0,
+            "y0": 148.14,
+            "x1": 515.712,
+            "y1": 160.14
+        },
+        "order": 289
+    },
+    {
+        "block_id": "0df98a29-b4c9-43e1-a814-9d126484b474",
+        "text": "likelihood to graduate.",
+        "block_type": "paragraph",
+        "page": 10,
+        "section": "3.1.1 Describe the product\u2019s ability to use the University\u2019s own data to identify a student\u2019s",
+        "bbox": {
+            "x0": 108.0,
+            "y0": 161.93999999999994,
+            "x1": 225.576,
+            "y1": 173.93999999999994
+        },
+        "order": 290
+    },
+    {
+        "block_id": "b9cfbbfd-5844-470c-a599-c07f57f91d5a",
+        "text": "using non-academic data?",
+        "block_type": "paragraph",
+        "page": 10,
+        "section": "3.1.1 Describe the product\u2019s ability to use the University\u2019s own data to identify a student\u2019s",
+        "bbox": {
+            "x0": 143.99999999999994,
+            "y0": 215.3399999999998,
+            "x1": 284.832,
+            "y1": 227.3399999999998
+        },
+        "order": 293
+    },
+    {
+        "block_id": "0ae6451c-6d60-4624-b24f-426d6f106c9c",
+        "text": "to persist based on dynamic and changing data gathered over the course of the",
+        "block_type": "paragraph",
+        "page": 10,
+        "section": "3.1.2 Describe the frequency with which the product re-calculates the student\u2019s likelihood",
+        "bbox": {
+            "x0": 107.99999999999994,
+            "y0": 282.5399999999997,
+            "x1": 529.752,
+            "y1": 294.5399999999997
+        },
+        "order": 297
+    },
+    {
+        "block_id": "6ca80b45-fd5c-4766-aab3-4fdfd65c1d64",
+        "text": "b. Describe how additional student data identified as relevant to DU persistence",
+        "block_type": "paragraph",
+        "page": 10,
+        "section": "3.1.3 Describe the customization available within the product.",
+        "bbox": {
+            "x0": 108.0,
+            "y0": 369.53999999999974,
+            "x1": 553.0332000000004,
+            "y1": 381.53999999999974
+        },
+        "order": 302
+    },
+    {
+        "block_id": "8b05b659-1667-4334-afd4-add6d2d98d09",
+        "text": "can be added to your models. Is there an approval process or workflow",
+        "block_type": "paragraph",
+        "page": 10,
+        "section": "3.1.3 Describe the customization available within the product.",
+        "bbox": {
+            "x0": 144.0,
+            "y0": 383.33999999999975,
+            "x1": 521.0172000000002,
+            "y1": 395.33999999999975
+        },
+        "order": 303
+    },
+    {
+        "block_id": "5ecc0a75-65d3-4a4c-ab00-45a766db26cc",
+        "text": "c. Describe the ability to view these results according to specific sub-groups of",
+        "block_type": "paragraph",
+        "page": 10,
+        "section": "3.1.3 Describe the customization available within the product.",
+        "bbox": {
+            "x0": 108.0,
+            "y0": 416.93999999999977,
+            "x1": 546.2160000000001,
+            "y1": 428.93999999999977
+        },
+        "order": 305
+    },
+    {
+        "block_id": "46696aa9-040d-4c7a-97eb-2a8440c85075",
+        "text": "persist for a student displaying specific course-related behavior, e.g. earning a",
+        "block_type": "paragraph",
+        "page": 10,
+        "section": "3.2.2 Describe the product\u2019s ability to identify the percentage change in likelihood to",
+        "bbox": {
+            "x0": 108.0,
+            "y0": 531.54,
+            "x1": 523.1532,
+            "y1": 543.5400000000001
+        },
+        "order": 312
+    },
+    {
+        "block_id": "bfbaf872-0d6e-4c55-ab07-c5e9a08e0140",
+        "text": "included in analysis.",
+        "block_type": "paragraph",
+        "page": 10,
+        "section": "3.3.2 Describe the process by which the vendor identifies programs or initiatives to be",
+        "bbox": {
+            "x0": 108.0,
+            "y0": 665.94,
+            "x1": 215.37599999999998,
+            "y1": 677.94
+        },
+        "order": 320
+    },
+    {
+        "block_id": "7e1fd00f-8329-451d-ac1b-a25a23e24703",
+        "text": "and tabbed as follows:",
+        "block_type": "paragraph",
+        "page": 11,
+        "section": "3.5 ORGANIZATIONAL SUPPORT AND EXPERIENCE",
+        "bbox": {
+            "x0": 72.0,
+            "y0": 256.7399999999999,
+            "x1": 191.37599999999998,
+            "y1": 268.7399999999999
+        },
+        "order": 335
+    },
+    {
+        "block_id": "a12ee397-be6a-495f-8e9d-d559fbebd471",
+        "text": "concluded. List any sanctions or penalties brought against your firm or any of its",
+        "block_type": "paragraph",
+        "page": 11,
+        "section": "3.5.5 Describe any pending, concluded or threatened litigation, administrative proceedings",
+        "bbox": {
+            "x0": 108.0,
+            "y0": 539.3400000000001,
+            "x1": 531.7188000000001,
+            "y1": 551.3400000000001
+        },
+        "order": 352
+    },
+    {
+        "block_id": "ccc22a1d-40fa-4e1f-bc45-acbd52fe612a",
+        "text": "required to give an oral presentation of their proposal to representatives of the",
+        "block_type": "paragraph",
+        "page": 12,
+        "section": "3.5.9 Oral Presentation - Agencies who submit a proposal in response to this RFP may be",
+        "bbox": {
+            "x0": 107.99999999999997,
+            "y0": 108.53999999999985,
+            "x1": 521.7156000000002,
+            "y1": 120.53999999999985
+        },
+        "order": 367
+    },
+    {
+        "block_id": "b8bfa2ae-b96b-4b4c-a872-7f907b66c2bd",
+        "text": "can be found in Appendix A:",
+        "block_type": "paragraph",
+        "page": 13,
+        "section": "4.3.1 MANDATORY SUBMITTAL FORMS",
+        "bbox": {
+            "x0": 72.0,
+            "y0": 553.38,
+            "x1": 222.096,
+            "y1": 565.38
+        },
+        "order": 395
+    },
+    {
+        "block_id": "2851a78f-c4a2-4c47-9139-d42258146cfc",
+        "text": "outlines in Section 2:",
+        "block_type": "paragraph",
+        "page": 15,
+        "section": "5. FINANCIAL PROPOSAL",
+        "bbox": {
+            "x0": 72.0,
+            "y0": 143.57999999999993,
+            "x1": 182.80799999999996,
+            "y1": 155.57999999999993
+        },
+        "order": 428
+    },
+    {
+        "block_id": "5bb0ba61-e6d1-4e8e-ac58-8b9c546863a3",
+        "text": "Please provide details relating to the above costs.",
+        "block_type": "paragraph",
+        "page": 15,
+        "section": "5. FINANCIAL PROPOSAL",
+        "bbox": {
+            "x0": 72.0,
+            "y0": 357.78,
+            "x1": 336.216,
+            "y1": 369.78
+        },
+        "order": 434
+    },
+    {
+        "block_id": "edbaa332-bd0b-46df-b973-f7c8b66bb313",
+        "text": "Undersigned to enter into a Contract with the acts and things therein provided,",
+        "block_type": "paragraph",
+        "page": 17,
+        "section": "STATEMENT OF COMPLIANCE",
+        "bbox": {
+            "x0": 135.01999999999998,
+            "y0": 128.61199999999985,
+            "x1": 539.9839999999999,
+            "y1": 140.61199999999985
+        },
+        "order": 442
+    },
+    {
+        "block_id": "c8831fa5-78b3-4af6-a035-169596d78d92",
+        "text": "offer at any time during said period by notifying the Undersigned of the acceptance",
+        "block_type": "paragraph",
+        "page": 17,
+        "section": "STATEMENT OF COMPLIANCE",
+        "bbox": {
+            "x0": 135.01999999999998,
+            "y0": 170.01199999999972,
+            "x1": 539.66,
+            "y1": 182.01199999999972
+        },
+        "order": 445
+    },
+    {
+        "block_id": "b8e8b566-68e8-4cb8-864a-9b060e237c72",
+        "text": "under the laws of the State of , has its business at",
+        "block_type": "paragraph",
+        "page": 17,
+        "section": "STATEMENT OF COMPLIANCE",
+        "bbox": {
+            "x0": 135.01999999999998,
+            "y0": 225.212,
+            "x1": 415.70000000000005,
+            "y1": 237.212
+        },
+        "order": 448
+    },
+    {
+        "block_id": "fafdda53-b508-48fe-9e31-c29e3ea08440",
+        "text": "Sign by",
+        "block_type": "paragraph",
+        "page": 17,
+        "section": "STATEMENT OF COMPLIANCE",
+        "bbox": {
+            "x0": 135.02,
+            "y0": 432.262,
+            "x1": 172.07600000000002,
+            "y1": 444.262
+        },
+        "order": 454
+    },
+    {
+        "block_id": "c1c533a0-fb3c-4536-a4c2-18fc73baf755",
+        "text": "Attested by",
+        "block_type": "paragraph",
+        "page": 17,
+        "section": "STATEMENT OF COMPLIANCE",
+        "bbox": {
+            "x0": 135.38,
+            "y0": 487.462,
+            "x1": 190.448,
+            "y1": 499.462
+        },
+        "order": 456
+    },
+    {
+        "block_id": "b1f60281-a10a-489b-9a3b-f4285407c2e4",
+        "text": "If the Contractor/Vendor does not submit the Affirmative Action document within the required",
+        "block_type": "paragraph",
+        "page": 18,
+        "section": "PROFESSIONAL OR SERVICE CONTRACTING",
+        "bbox": {
+            "x0": 90.00413999999999,
+            "y0": 625.33064,
+            "x1": 507.87988200000063,
+            "y1": 636.31064
+        },
+        "order": 486
+    },
+    {
+        "block_id": "c33a7495-9097-44a5-9251-2dca078e24c1",
+        "text": "award the contract to the next lowest responder.",
+        "block_type": "paragraph",
+        "page": 18,
+        "section": "PROFESSIONAL OR SERVICE CONTRACTING",
+        "bbox": {
+            "x0": 90.0,
+            "y0": 688.57086,
+            "x1": 300.828078,
+            "y1": 699.5508600000001
+        },
+        "order": 490
+    },
+    {
+        "block_id": "25211fab-78f8-40ad-9d65-6111d3b9997c",
+        "text": "The contractor or subcontractor, where applicable, will not discriminate",
+        "block_type": "paragraph",
+        "page": 19,
+        "section": "PROCUREMENT, PROFESSIONAL AND SERVICE CONTRACTS",
+        "bbox": {
+            "x0": 161.9993251824,
+            "y0": 156.18300000000022,
+            "x1": 506.52135124080024,
+            "y1": 168.18300000000022
+        },
+        "order": 495
+    },
+    {
+        "block_id": "7073226e-ddea-4078-bb87-1f453878e378",
+        "text": "limited to the following: employment, upgrading, demotion, or transfer;",
+        "block_type": "paragraph",
+        "page": 19,
+        "section": "PROCUREMENT, PROFESSIONAL AND SERVICE CONTRACTS",
+        "bbox": {
+            "x0": 125.99895210000001,
+            "y0": 252.7820000000005,
+            "x1": 473.67498214319994,
+            "y1": 264.7820000000005
+        },
+        "order": 502
+    },
+    {
+        "block_id": "9366904f-81a7-41e6-99fe-a5c3cc4b208c",
+        "text": "The contractor or subcontractor, where applicable, will send to each labor",
+        "block_type": "paragraph",
+        "page": 19,
+        "section": "PROCUREMENT, PROFESSIONAL AND SERVICE CONTRACTS",
+        "bbox": {
+            "x0": 161.9993251824,
+            "y0": 404.58500000000043,
+            "x1": 515.6191365432003,
+            "y1": 416.58500000000043
+        },
+        "order": 513
+    },
+    {
+        "block_id": "9f8fdc75-92da-4988-b6db-6ccbb08d7b25",
+        "text": "amended and supplemented from time to time and the Americans with Disabilities",
+        "block_type": "paragraph",
+        "page": 19,
+        "section": "PROCUREMENT, PROFESSIONAL AND SERVICE CONTRACTS",
+        "bbox": {
+            "x0": 125.99895210000001,
+            "y0": 514.9850000000004,
+            "x1": 521.4638783940002,
+            "y1": 526.9850000000004
+        },
+        "order": 521
+    },
+    {
+        "block_id": "91369c8d-8c8b-40a4-b207-6693a0ba711c",
+        "text": "promulgated by the Treasurer pursuant to P.L. 1975, c. 127, as amended and",
+        "block_type": "paragraph",
+        "page": 19,
+        "section": "PROCUREMENT, PROFESSIONAL AND SERVICE CONTRACTS",
+        "bbox": {
+            "x0": 125.99296350000002,
+            "y0": 625.3890000000004,
+            "x1": 492.8833088484001,
+            "y1": 637.3890000000004
+        },
+        "order": 529
+    },
+    {
+        "block_id": "e34ba9a9-100e-4193-840f-1fc2cc294007",
+        "text": "supplemented from time to time.",
+        "block_type": "paragraph",
+        "page": 19,
+        "section": "PROCUREMENT, PROFESSIONAL AND SERVICE CONTRACTS",
+        "bbox": {
+            "x0": 125.99895210000001,
+            "y0": 639.1900000000003,
+            "x1": 283.08118770600004,
+            "y1": 651.1900000000003
+        },
+        "order": 530
+    },
+    {
+        "block_id": "6d1775bd-ce80-4cf9-ba77-8ec7e95569b5",
+        "text": "taken without regard to age, race, creed, color, national origin, ancestry, marital",
+        "block_type": "paragraph",
+        "page": 20,
+        "section": "PROCUREMENT, PROFESSIONAL AND SERVICE CONTRACTS",
+        "bbox": {
+            "x0": 126.0,
+            "y0": 197.58200000000045,
+            "x1": 508.1145403140001,
+            "y1": 209.58200000000045
+        },
+        "order": 544
+    },
+    {
+        "block_id": "2f7de7d3-1234-45e2-8a59-dddffad79405",
+        "text": "The contractor and its subcontractors shall furnish such reports or other",
+        "block_type": "paragraph",
+        "page": 20,
+        "section": "PROCUREMENT, PROFESSIONAL AND SERVICE CONTRACTS",
+        "bbox": {
+            "x0": 161.9993749824,
+            "y0": 252.7820000000006,
+            "x1": 504.4556095164002,
+            "y1": 264.7820000000006
+        },
+        "order": 548
+    },
+    {
+        "block_id": "db01c60b-4452-46bb-9e69-e2182075d2de",
+        "text": "indirectly, entered into any agreement, participated in any collusion, or otherwise taken any action in",
+        "block_type": "paragraph",
+        "page": 21,
+        "section": "2039 Kennedy Boulevard",
+        "bbox": {
+            "x0": 90.02399999999994,
+            "y0": 307.7233600000001,
+            "x1": 521.5189840399999,
+            "y1": 317.68336000000016
+        },
+        "order": 562
+    },
+    {
+        "block_id": "8ef42e95-0373-4d77-b443-ef7829fbd268",
+        "text": "Sworn to and subscribed before this _________________________",
+        "block_type": "paragraph",
+        "page": 21,
+        "section": "2039 Kennedy Boulevard",
+        "bbox": {
+            "x0": 90.02400000000003,
+            "y0": 435.42335999999995,
+            "x1": 360.22363999999993,
+            "y1": 445.38336
+        },
+        "order": 569
+    },
+    {
+        "block_id": "4289f532-4cf9-4534-967a-9cd7e5703309",
+        "text": "indirectly, entered into any agreement, participated in any collusion, or otherwise taken any action in",
+        "block_type": "paragraph",
+        "page": 21,
+        "section": "NON-COLLUSION STATEMENT",
+        "bbox": {
+            "x0": 90.024,
+            "y0": 615.96936,
+            "x1": 492.82588,
+            "y1": 625.9293600000001
+        },
+        "order": 580
+    },
+    {
+        "block_id": "896c51a6-efbd-4ee6-acac-3bb34e61cf84",
+        "text": "included in the proposal and must be properly executed in order to have the RFP response considered.",
+        "block_type": "paragraph",
+        "page": 21,
+        "section": "NON-COLLUSION STATEMENT",
+        "bbox": {
+            "x0": 90.024,
+            "y0": 638.9733600000001,
+            "x1": 497.3354560799999,
+            "y1": 649.83972
+        },
+        "order": 582
+    },
+    {
+        "block_id": "c31ba015-d9e4-4228-96b3-d75bc18a3bea",
+        "text": "was superseded by Public Law 2005, c. 51, signed into law on March 22, 2005 (\u201cChapter 51\u201d).",
+        "block_type": "paragraph",
+        "page": 22,
+        "section": "INFORMATION AND INSTRUCTIONS",
+        "bbox": {
+            "x0": 24.366999999999962,
+            "y0": 220.75440000000003,
+            "x1": 440.15900000000016,
+            "y1": 230.75440000000003
+        },
+        "order": 593
+    },
+    {
+        "block_id": "254913bd-2fbe-417f-98d9-ce79c4cd3c6c",
+        "text": "protect the integrity of procurement decisions and increase the public\u2019s confidence in government. The Executive Order",
+        "block_type": "paragraph",
+        "page": 22,
+        "section": "INFORMATION AND INSTRUCTIONS",
+        "bbox": {
+            "x0": 24.366999999999962,
+            "y0": 266.76440000000014,
+            "x1": 554.1170000000008,
+            "y1": 276.76440000000014
+        },
+        "order": 595
+    },
+    {
+        "block_id": "074074ce-8a6e-4bc5-8efb-31c50f55ece8",
+        "text": "builds upon the provisions of Chapter 51.",
+        "block_type": "paragraph",
+        "page": 22,
+        "section": "INFORMATION AND INSTRUCTIONS",
+        "bbox": {
+            "x0": 24.366999999999962,
+            "y0": 278.21440000000007,
+            "x1": 206.14899999999994,
+            "y1": 288.21440000000007
+        },
+        "order": 596
+    },
+    {
+        "block_id": "98e31586-4d08-4fd1-be27-98a738ef0dab",
+        "text": "response is that the vendor is within an approved two-year period, then the response so stating should",
+        "block_type": "paragraph",
+        "page": 22,
+        "section": "INFORMATION AND INSTRUCTIONS",
+        "bbox": {
+            "x0": 24.297000000000025,
+            "y0": 444.53169999999994,
+            "x1": 515.6920000000005,
+            "y1": 454.53169999999994
+        },
+        "order": 607
+    },
+    {
+        "block_id": "8f495fcf-ba5d-41be-af9d-0cb183f2f97d",
+        "text": "be placed with the bid/contract documentation for the subject project.",
+        "block_type": "paragraph",
+        "page": 22,
+        "section": "INFORMATION AND INSTRUCTIONS",
+        "bbox": {
+            "x0": 24.297000000000025,
+            "y0": 456.0516999999999,
+            "x1": 345.60699999999997,
+            "y1": 466.0516999999999
+        },
+        "order": 608
+    },
+    {
+        "block_id": "bee762cc-7bd8-4d02-b547-8aed86d26d0e",
+        "text": "Business Name \u2013 Enter the full legal name of the vendor, including trade name if applicable.",
+        "block_type": "paragraph",
+        "page": 22,
+        "section": "INFORMATION AND INSTRUCTIONS",
+        "bbox": {
+            "x0": 24.368,
+            "y0": 555.7710999999999,
+            "x1": 435.15700000000004,
+            "y1": 566.0210999999999
+        },
+        "order": 613
+    },
+    {
+        "block_id": "639cd10f-1a6a-49c8-b821-02836d209a00",
+        "text": "Vendor Email \u2013 Enter the vendor\u2019s primary email address.",
+        "block_type": "paragraph",
+        "page": 22,
+        "section": "INFORMATION AND INSTRUCTIONS",
+        "bbox": {
+            "x0": 24.297999999999995,
+            "y0": 614.5210999999999,
+            "x1": 283.97299999999996,
+            "y1": 624.8111
+        },
+        "order": 616
+    },
+    {
+        "block_id": "11037f67-40be-4a57-b662-6caf5e5d624e",
+        "text": "Listing of officers, shareholders, partners or members - Based on the box checked for the business type,",
+        "block_type": "paragraph",
+        "page": 22,
+        "section": "INFORMATION AND INSTRUCTIONS",
+        "bbox": {
+            "x0": 24.377999999999986,
+            "y0": 689.8411,
+            "x1": 506.84000000000003,
+            "y1": 700.1611
+        },
+        "order": 619
+    },
+    {
+        "block_id": "6ad71600-a65c-4315-b184-72f41473ed93",
+        "text": "Otherwise, please attach additional pages as necessary.",
+        "block_type": "paragraph",
+        "page": 23,
+        "section": "INFORMATION AND INSTRUCTIONS",
+        "bbox": {
+            "x0": 37.0181,
+            "y0": 302.4376,
+            "x1": 287.1741,
+            "y1": 312.4376
+        },
+        "order": 624
+    },
+    {
+        "block_id": "9983f406-6c1d-461a-9529-f3c5209a574b",
+        "text": "Read the five statements of certification prior to signing.",
+        "block_type": "paragraph",
+        "page": 23,
+        "section": "INFORMATION AND INSTRUCTIONS",
+        "bbox": {
+            "x0": 35.93910000000002,
+            "y0": 619.468,
+            "x1": 304.31309999999996,
+            "y1": 629.468
+        },
+        "order": 632
+    },
+    {
+        "block_id": "aea08ebf-9c71-4461-b8c4-0803c1198a0c",
+        "text": "Contributor's Name - Enter the full name of the contributor.",
+        "block_type": "paragraph",
+        "page": 23,
+        "section": "INFORMATION AND INSTRUCTIONS",
+        "bbox": {
+            "x0": 38.17110000000001,
+            "y0": 238.86739999999986,
+            "x1": 304.5310999999999,
+            "y1": 249.1873999999999
+        },
+        "order": 640
+    },
+    {
+        "block_id": "c7827ccf-b22d-452c-a889-fd9e829b96f7",
+        "text": "Type of Contribution - Select the type of contribution from the examples given.",
+        "block_type": "paragraph",
+        "page": 23,
+        "section": "INFORMATION AND INSTRUCTIONS",
+        "bbox": {
+            "x0": 39.25110000000001,
+            "y0": 216.83129999999994,
+            "x1": 392.7491,
+            "y1": 227.1513
+        },
+        "order": 649
+    },
+    {
+        "block_id": "1328eff9-9e06-4699-9ef4-247d26c91034",
+        "text": "USEFUL DEFINITIONS for the purposes of Chapter 51 and Executive Order 117",
+        "block_type": "paragraph",
+        "page": 24,
+        "section": "INFORMATION AND INSTRUCTIONS",
+        "bbox": {
+            "x0": 54.0231,
+            "y0": 387.0277,
+            "x1": 525.8626000000002,
+            "y1": 398.0277
+        },
+        "order": 661
+    },
+    {
+        "block_id": "e6980fd4-934f-4d43-bcf8-dfdb728108bd",
+        "text": "directly or indirectly controlled by the business entity; (vii) any political organization organized under 26 U.S.C.A. \u00a7 527 that",
+        "block_type": "paragraph",
+        "page": 24,
+        "section": "INFORMATION AND INSTRUCTIONS",
+        "bbox": {
+            "x0": 28.827999999999975,
+            "y0": 503.50680000000006,
+            "x1": 572.2000000000006,
+            "y1": 513.5068000000001
+        },
+        "order": 670
+    },
+    {
+        "block_id": "3d377008-3413-458f-9120-2f891f1c6b7b",
+        "text": "is directly or indirectly controlled by the business entity, other than a candidate committee, election fund, or political party",
+        "block_type": "paragraph",
+        "page": 24,
+        "section": "INFORMATION AND INSTRUCTIONS",
+        "bbox": {
+            "x0": 28.827999999999975,
+            "y0": 515.1668000000001,
+            "x1": 563.4080000000008,
+            "y1": 525.1668000000001
+        },
+        "order": 671
+    },
+    {
+        "block_id": "4520fcf7-18c4-4093-be18-b539312ac548",
+        "text": "means any natural or legal person, business corporation, professional services corporation,",
+        "block_type": "paragraph",
+        "page": 24,
+        "section": "INFORMATION AND INSTRUCTIONS",
+        "bbox": {
+            "x0": 156.9833,
+            "y0": 410.28679999999997,
+            "x1": 588.3233000000004,
+            "y1": 420.28679999999997
+        },
+        "order": 674
+    },
+    {
+        "block_id": "d7b87da0-7255-4daf-a386-8f08cc58b037",
+        "text": "should be sent to the Chapter 51 Review Unit.",
+        "block_type": "paragraph",
+        "page": 24,
+        "section": "INFORMATION AND INSTRUCTIONS",
+        "bbox": {
+            "x0": 65.86329999999998,
+            "y0": 104.17680000000007,
+            "x1": 269.8733,
+            "y1": 114.17680000000007
+        },
+        "order": 678
+    },
+    {
+        "block_id": "2fb09dea-41dd-4b54-a15a-90bc7f8356c8",
+        "text": "\u201cPolitical Party Committee\u201d means:",
+        "block_type": "paragraph",
+        "page": 25,
+        "section": "INFORMATION AND INSTRUCTIONS",
+        "bbox": {
+            "x0": 39.741,
+            "y0": 487.28979999999996,
+            "x1": 205.666,
+            "y1": 497.5798
+        },
+        "order": 708
+    },
+    {
+        "block_id": "4e7df200-8df0-4178-92bd-d769d3ed853e",
+        "text": "USEFUL DEFINITIONS for the purposes of Chapter 51 and Executive Order 117",
+        "block_type": "paragraph",
+        "page": 25,
+        "section": "INFORMATION AND INSTRUCTIONS",
+        "bbox": {
+            "x0": 55.8001,
+            "y0": 63.056100000000015,
+            "x1": 527.6396000000002,
+            "y1": 74.05610000000001
+        },
+        "order": 712
+    },
+    {
+        "block_id": "beca6f81-5cc8-4c27-9be1-635c8d07e190",
+        "text": "\u201cLegislative Leadership Committee\u201dmeans a committee established, authorized to be established, or designated by",
+        "block_type": "paragraph",
+        "page": 25,
+        "section": "INFORMATION AND INSTRUCTIONS",
+        "bbox": {
+            "x0": 40.4651,
+            "y0": 430.9248,
+            "x1": 566.2711000000002,
+            "y1": 441.2448
+        },
+        "order": 713
+    },
+    {
+        "block_id": "2a390ea7-a2e2-4119-a4aa-dfb25cc7206b",
+        "text": "or defeat during a subsequent election, provided that the group, corporation, partnership, association or other",
+        "block_type": "paragraph",
+        "page": 25,
+        "section": "INFORMATION AND INSTRUCTIONS",
+        "bbox": {
+            "x0": 42.910999999999945,
+            "y0": 286.5458,
+            "x1": 525.4590000000006,
+            "y1": 296.5458
+        },
+        "order": 731
+    },
+    {
+        "block_id": "502b653a-9a3a-47e1-930d-fdbf95030a96",
+        "text": "made to or received by a candidate committee, joint candidates committee, or political committee; or per calendar",
+        "block_type": "paragraph",
+        "page": 25,
+        "section": "INFORMATION AND INSTRUCTIONS",
+        "bbox": {
+            "x0": 43.345099999999974,
+            "y0": 105.10440000000006,
+            "x1": 544.7191000000006,
+            "y1": 115.10440000000006
+        },
+        "order": 741
+    },
+    {
+        "block_id": "575f2d1b-5028-411d-948e-13b063654b4a",
+        "text": "year made to or received by a political party committee, legislative leadership committee, or continuing political",
+        "block_type": "paragraph",
+        "page": 25,
+        "section": "INFORMATION AND INSTRUCTIONS",
+        "bbox": {
+            "x0": 43.345099999999974,
+            "y0": 117.12440000000004,
+            "x1": 531.9231000000007,
+            "y1": 127.12440000000004
+        },
+        "order": 742
+    },
+    {
+        "block_id": "19a3eb79-b534-4fe5-a026-b68671a59194",
+        "text": "Please check if requesting",
+        "block_type": "paragraph",
+        "page": 26,
+        "section": "FOR STATE AGENCY USE ONLY",
+        "bbox": {
+            "x0": 414.0008,
+            "y0": 222.03449999999998,
+            "x1": 546.4502,
+            "y1": 231.03449999999998
+        },
+        "order": 756
+    },
+    {
+        "block_id": "42ba374b-b5d6-48d2-ba17-ec8d35310584",
+        "text": "(Including trade name if applicable)",
+        "block_type": "paragraph",
+        "page": 26,
+        "section": "FOR STATE AGENCY USE ONLY",
+        "bbox": {
+            "x0": 229.0321,
+            "y0": 272.9385,
+            "x1": 391.2688000000001,
+            "y1": 281.93850000000003
+        },
+        "order": 759
+    },
+    {
+        "block_id": "d8439c5b-2612-4e57-b7ce-cb5990342e02",
+        "text": "Address __________________________________________________________________________________",
+        "block_type": "paragraph",
+        "page": 26,
+        "section": "FOR STATE AGENCY USE ONLY",
+        "bbox": {
+            "x0": 54.0001,
+            "y0": 288.7065,
+            "x1": 562.2498999999999,
+            "y1": 297.7065
+        },
+        "order": 760
+    },
+    {
+        "block_id": "e8522922-dbd9-4630-8cbf-b163cf957e14",
+        "text": "Check off the business type and list below the required information for the type of business selected.",
+        "block_type": "paragraph",
+        "page": 26,
+        "section": "FOR STATE AGENCY USE ONLY",
+        "bbox": {
+            "x0": 82.6561,
+            "y0": 354.2247,
+            "x1": 537.898500000001,
+            "y1": 362.2247
+        },
+        "order": 763
+    },
+    {
+        "block_id": "06a5e449-6891-4ae7-8de0-4aa6619acf7a",
+        "text": "1. Report below all contributions solicited or made during the 4 years immediately preceding the",
+        "block_type": "bullet",
+        "page": 27,
+        "section": "MUST BE COMPLETED IN FULL",
+        "bbox": {
+            "x0": 69.7891,
+            "y0": 62.163099999999986,
+            "x1": 512.0891,
+            "y1": 70.16309999999999
+        },
+        "order": 790
+    },
+    {
+        "block_id": "ea69583e-8c3f-46f4-be23-b8cd6586b4c4",
+        "text": "2. Report below all contributions solicited or made during the 5 \u00bd years immediately preceding the",
+        "block_type": "bullet",
+        "page": 27,
+        "section": "MUST BE COMPLETED IN FULL",
+        "bbox": {
+            "x0": 69.7891,
+            "y0": 123.00329999999997,
+            "x1": 524.2795000000001,
+            "y1": 131.00329999999997
+        },
+        "order": 794
+    },
+    {
+        "block_id": "337664c6-b2d3-4dae-9df5-88e4872635d8",
+        "text": "3. Report below all contributions solicited or made during the 18 months immediately preceding the",
+        "block_type": "bullet",
+        "page": 27,
+        "section": "MUST BE COMPLETED IN FULL",
+        "bbox": {
+            "x0": 69.7891,
+            "y0": 193.41930000000002,
+            "x1": 526.9371000000001,
+            "y1": 201.41930000000002
+        },
+        "order": 799
+    },
+    {
+        "block_id": "88c84dfd-8541-4578-abdb-e436ff733fd2",
+        "text": "Click the \u201cAdd a Contribution\u201d tab to enter additional contributions. Remove Contribution",
+        "block_type": "paragraph",
+        "page": 27,
+        "section": "MUST BE COMPLETED IN FULL",
+        "bbox": {
+            "x0": 90.4752,
+            "y0": 386.9808,
+            "x1": 533.9094000000001,
+            "y1": 399.70480000000003
+        },
+        "order": 810
+    },
+    {
+        "block_id": "e1134c92-9c6e-4b34-817f-08a5b1248958",
+        "text": "Add a Contribution",
+        "block_type": "paragraph",
+        "page": 27,
+        "section": "MUST BE COMPLETED IN FULL",
+        "bbox": {
+            "x0": 95.0022,
+            "y0": 406.84380000000004,
+            "x1": 175.11220000000003,
+            "y1": 416.84380000000004
+        },
+        "order": 814
+    },
+    {
+        "block_id": "e7d33f82-15d8-4180-b57b-72ecee0e5719",
+        "text": "included with this submittal.",
+        "block_type": "paragraph",
+        "page": 27,
+        "section": "(B)",
+        "bbox": {
+            "x0": 73.5081,
+            "y0": 563.9951,
+            "x1": 201.52500000000003,
+            "y1": 572.9951
+        },
+        "order": 825
+    },
+    {
+        "block_id": "1e86184b-57eb-4fd2-899c-bb6170bbdcf5",
+        "text": "Remove Contribution",
+        "block_type": "table_row",
+        "page": 27,
+        "table_index": 0,
+        "row": 0,
+        "order": 839
+    },
+    {
+        "block_id": "b9492769-b14a-45cb-85e8-c6ab96455a4f",
+        "text": "Add a Contribution",
+        "block_type": "table_row",
+        "page": 27,
+        "table_index": 0,
+        "row": 1,
+        "order": 840
+    },
+    {
+        "block_id": "24dbceb9-c728-4d0c-874f-e27f987f9202",
+        "text": "c) Within the 18 months immediately preceding the last day of the sitting Governor or Lieutenant Governor\u2019s first",
+        "block_type": "bullet",
+        "page": 28,
+        "section": "OR",
+        "bbox": {
+            "x0": 90.5042,
+            "y0": 273.0802,
+            "x1": 548.3977999999985,
+            "y1": 281.0802
+        },
+        "order": 853
+    },
+    {
+        "block_id": "f1981661-cb96-4df9-88bd-159ca645af3c",
+        "text": "Has no ongoing business activities in Northern Ireland and does not maintain a physical presence therein",
+        "block_type": "paragraph",
+        "page": 30,
+        "section": "NORTHERN IRELAND ACT OF 1989.",
+        "bbox": {
+            "x0": 61.263419999999996,
+            "y0": 328.35696,
+            "x1": 584.6130420000003,
+            "y1": 339.33696000000003
+        },
+        "order": 907
+    },
+    {
+        "block_id": "c04958d9-d7bf-45fa-bceb-29625471805e",
+        "text": "through the completion of any contracts with the State to notify the State in writing of any changes to the information contained herein; that",
+        "block_type": "paragraph",
+        "page": 30,
+        "section": "NORTHERN IRELAND ACT OF 1989.",
+        "bbox": {
+            "x0": 24.17999999999995,
+            "y0": 495.957,
+            "x1": 588.6419999999999,
+            "y1": 504.957
+        },
+        "order": 917
+    },
+    {
+        "block_id": "55862f79-38c0-460d-b4c4-d13bcc80569d",
+        "text": "declare any contract(s) resulting from this certification void and unenforceable.",
+        "block_type": "paragraph",
+        "page": 30,
+        "section": "NORTHERN IRELAND ACT OF 1989.",
+        "bbox": {
+            "x0": 24.17999999999995,
+            "y0": 533.406,
+            "x1": 338.2935,
+            "y1": 542.4060000000001
+        },
+        "order": 920
+    },
+    {
+        "block_id": "10eb1b87-ac88-4e6a-9e89-01591c39add1",
+        "text": "If any of the services cannot be performed within the United States, the Contractor shall state, with specificity the",
+        "block_type": "paragraph",
+        "page": 31,
+        "section": "SOURCE DISCLOSURE CERTIFICATION FORM",
+        "bbox": {
+            "x0": 54.00264000000004,
+            "y0": 233.28372000000002,
+            "x1": 551.38542,
+            "y1": 243.30372
+        },
+        "order": 936
+    },
+    {
+        "block_id": "f714c501-0484-450d-b9a0-90553548c76f",
+        "text": "cannot be performed in USA",
+        "block_type": "paragraph",
+        "page": 31,
+        "section": "SOURCE DISCLOSURE CERTIFICATION FORM",
+        "bbox": {
+            "x0": 432.2376,
+            "y0": 278.1332400000001,
+            "x1": 558.972564,
+            "y1": 289.33560000000017
+        },
+        "order": 944
+    },
+    {
+        "block_id": "02801321-95bd-487b-a457-fa0ca1421c14",
+        "text": "referenced solicitation or extension thereof will be immediately reported by the Contractor to the Director, Division of",
+        "block_type": "paragraph",
+        "page": 31,
+        "section": "SOURCE DISCLOSURE CERTIFICATION FORM",
+        "bbox": {
+            "x0": 54.0,
+            "y0": 417.47076000000015,
+            "x1": 572.4909119999996,
+            "y1": 428.67312000000015
+        },
+        "order": 946
+    },
+    {
+        "block_id": "95b0fc7f-f968-43f8-a972-a2093e79e7e3",
+        "text": "failure to shift the services would result in economic hardship to the State of New Jersey, the Contractor shall be",
+        "block_type": "paragraph",
+        "page": 31,
+        "section": "SOURCE DISCLOSURE CERTIFICATION FORM",
+        "bbox": {
+            "x0": 54.0,
+            "y0": 533.7027600000002,
+            "x1": 558.0711300000002,
+            "y1": 543.7227600000002
+        },
+        "order": 954
+    },
+    {
+        "block_id": "7dc0a651-5e16-4190-b0ca-54ee734d06bc",
+        "text": "Give Form to the",
+        "block_type": "paragraph",
+        "page": 32,
+        "section": "W-9",
+        "bbox": {
+            "x0": 495.6,
+            "y0": 44.16399999999999,
+            "x1": 566.9340000000001,
+            "y1": 53.16399999999999
+        },
+        "order": 975
+    },
+    {
+        "block_id": "657a2bc2-06e6-40ba-8dea-3b3f3af2a806",
+        "text": "send to the IRS.",
+        "block_type": "paragraph",
+        "page": 32,
+        "section": "W-9",
+        "bbox": {
+            "x0": 495.6,
+            "y0": 65.7639999999999,
+            "x1": 563.775,
+            "y1": 74.7639999999999
+        },
+        "order": 977
+    },
+    {
+        "block_id": "6d1912aa-1a9a-4dde-a230-18c1cca22700",
+        "text": "Other (see instructions) \u25b6",
+        "block_type": "paragraph",
+        "page": 32,
+        "section": "3 Check appropriate box for federal tax classification; check only one of the following seven boxes:",
+        "bbox": {
+            "x0": 76.819,
+            "y0": 195.49699999999996,
+            "x1": 156.109,
+            "y1": 202.49699999999996
+        },
+        "order": 1000
+    },
+    {
+        "block_id": "ef8d01d9-70a3-47b0-a366-7143de239d9e",
+        "text": "Sign",
+        "block_type": "paragraph",
+        "page": 32,
+        "section": "7 List account number(s) here (optional)",
+        "bbox": {
+            "x0": 36.0,
+            "y0": 517.3219999999999,
+            "x1": 57.11,
+            "y1": 527.3219999999999
+        },
+        "order": 1038
+    },
+    {
+        "block_id": "50684024-44a0-47b2-98a7-285a4b93ad78",
+        "text": "\u2022 Form 1099-DIV (dividends, including those from stocks or mutual funds)",
+        "block_type": "bullet",
+        "page": 32,
+        "section": "7 List account number(s) here (optional)",
+        "bbox": {
+            "x0": 36.0,
+            "y0": 677.7439999999999,
+            "x1": 266.167,
+            "y1": 684.7439999999999
+        },
+        "order": 1055
+    },
+    {
+        "block_id": "03e7da01-4f13-49eb-bd81-5021150714f0",
+        "text": "\u2022 Form 1099-B (stock or mutual fund sales and certain other transactions by",
+        "block_type": "bullet",
+        "page": 32,
+        "section": "7 List account number(s) here (optional)",
+        "bbox": {
+            "x0": 36.0,
+            "y0": 699.2479999999999,
+            "x1": 274.1959999999999,
+            "y1": 706.2479999999999
+        },
+        "order": 1057
+    },
+    {
+        "block_id": "9f134e37-44c7-47f6-a43c-dea364f3c8b3",
+        "text": "\u2022 Form 1099-K (merchant card and third party network transactions)",
+        "block_type": "bullet",
+        "page": 32,
+        "section": "7 List account number(s) here (optional)",
+        "bbox": {
+            "x0": 36.0,
+            "y0": 728.5009999999999,
+            "x1": 248.905,
+            "y1": 735.5009999999999
+        },
+        "order": 1060
+    },
+    {
+        "block_id": "4f1313cd-8356-4793-bd19-f442a22b154c",
+        "text": "\u2022 Form 1098 (home mortgage interest), 1098-E (student loan interest), 1098-T",
+        "block_type": "bullet",
+        "page": 32,
+        "section": "7 List account number(s) here (optional)",
+        "bbox": {
+            "x0": 316.798,
+            "y0": 547.502,
+            "x1": 558.6410000000001,
+            "y1": 554.502
+        },
+        "order": 1061
+    },
+    {
+        "block_id": "afdf78e3-27d3-4224-bb2d-5786230e2f52",
+        "text": "\u2022 Form 1099-C (canceled debt)",
+        "block_type": "bullet",
+        "page": 32,
+        "section": "7 List account number(s) here (optional)",
+        "bbox": {
+            "x0": 316.798,
+            "y0": 566.0029999999999,
+            "x1": 414.04900000000004,
+            "y1": 573.0029999999999
+        },
+        "order": 1063
+    },
+    {
+        "block_id": "53972103-ddfa-4f6c-8065-bd1de650702b",
+        "text": "provide your correct TIN.",
+        "block_type": "paragraph",
+        "page": 32,
+        "section": "7 List account number(s) here (optional)",
+        "bbox": {
+            "x0": 316.798,
+            "y0": 596.502,
+            "x1": 394.83400000000006,
+            "y1": 603.502
+        },
+        "order": 1066
+    },
+    {
+        "block_id": "bc37253e-60ef-42a3-81d4-b5bc21124bea",
+        "text": "to be issued),",
+        "block_type": "paragraph",
+        "page": 32,
+        "section": "7 List account number(s) here (optional)",
+        "bbox": {
+            "x0": 316.798,
+            "y0": 644.2559999999999,
+            "x1": 358.93800000000005,
+            "y1": 651.2559999999999
+        },
+        "order": 1071
+    },
+    {
+        "block_id": "080a2bb1-4607-4745-bc6a-c350f5db3743",
+        "text": "3 Check appropriate box for federal tax classification; check only one of the following seven boxes:\nIndividual/sole proprietor or C Corporation S Corporation Partnership Trust/estate\nsingle-member LLC\nLimited liability company. Enter the tax classification (C=C corporation, S=S corporation, P=partnership) \u25b6\nNote. For a single-member LLC that is disregarded, do not check LLC; check the appropriate box in the line above for\nthe tax classification of the single-member owner.\nOther (see instructions) \u25b6",
+        "block_type": "table_row",
+        "page": 32,
+        "table_index": 0,
+        "row": 0,
+        "order": 1081
+    },
+    {
+        "block_id": "3bc9cd2c-b723-4bdb-8fc0-d7c3b25284c0",
+        "text": "5 Address (number, street, and apt. or suite no.)",
+        "block_type": "table_row",
+        "page": 32,
+        "table_index": 0,
+        "row": 1,
+        "order": 1082
+    },
+    {
+        "block_id": "2f0414d1-d7dd-4eca-8a0e-3ad80a852162",
+        "text": "6 City, state, and ZIP code",
+        "block_type": "table_row",
+        "page": 32,
+        "table_index": 0,
+        "row": 2,
+        "order": 1083
+    },
+    {
+        "block_id": "eeaddfa8-6147-40ad-ab45-f51898680886",
+        "text": "Social security number |  |  |  |  |  | ",
+        "block_type": "table_row",
+        "page": 32,
+        "table_index": 1,
+        "row": 0,
+        "order": 1084
+    },
+    {
+        "block_id": "52e0c261-ba3d-4af8-8144-86c840936c05",
+        "text": " |  |  |  |  |  | ",
+        "block_type": "table_row",
+        "page": 32,
+        "table_index": 1,
+        "row": 1,
+        "order": 1085
+    },
+    {
+        "block_id": "fbc7964f-4029-42cc-986f-32b285ae3b72",
+        "text": " | ",
+        "block_type": "table_row",
+        "page": 32,
+        "table_index": 2,
+        "row": 0,
+        "order": 1086
+    },
+    {
+        "block_id": "1cd626e1-d91c-4a28-93f1-26961dbd7877",
+        "text": "Employer identification number |  |  |  |  |  |  |  |  | ",
+        "block_type": "table_row",
+        "page": 32,
+        "table_index": 3,
+        "row": 0,
+        "order": 1087
+    },
+    {
+        "block_id": "99025888-33a2-4386-ba1a-5ce8c167cc77",
+        "text": " |  | \u2013 |  |  |  |  |  |  | ",
+        "block_type": "table_row",
+        "page": 32,
+        "table_index": 3,
+        "row": 1,
+        "order": 1088
+    },
+    {
+        "block_id": "7c0b41ef-dbda-4a49-9e14-9e95311dc442",
+        "text": "please complete and return this form to the email above.",
+        "block_type": "paragraph",
+        "page": 33,
+        "section": "2039 Kennedy Blvd., Hepburn Hall, Room 111",
+        "bbox": {
+            "x0": 49.8724,
+            "y0": 139.63170000000002,
+            "x1": 276.4462,
+            "y1": 149.63170000000002
+        },
+        "order": 1096
+    },
+    {
+        "block_id": "2faf7b5a-d9b3-4f18-bdd9-f1711750fdd2",
+        "text": "OTHER (please describe):",
+        "block_type": "paragraph",
+        "page": 33,
+        "section": "GUARANTEES OPPORTUNITIES TO BID OR RECEIVE ORDERS.",
+        "bbox": {
+            "x0": 268.364,
+            "y0": 623.0409999999999,
+            "x1": 368.28799999999995,
+            "y1": 635.0409999999999
+        },
+        "order": 1113
+    },
+    {
+        "block_id": "85e3cbc9-1557-478b-b05d-d777776b52ab",
+        "text": "prevail.",
+        "block_type": "paragraph",
+        "page": 34,
+        "section": "TERMS AND CONDITIONS",
+        "bbox": {
+            "x0": 90.00995999999981,
+            "y0": 210.69168000000002,
+            "x1": 120.21863999999981,
+            "y1": 220.65168000000006
+        },
+        "order": 1151
+    },
+    {
+        "block_id": "e3b555d1-aae4-4860-98da-35d62ea57045",
+        "text": "Refer to N.J.S. A. Title 14A chapter 13-3",
+        "block_type": "paragraph",
+        "page": 34,
+        "section": "1. STATE LAW REQUIRING MANDATORY COMPLIANCE BY ALL VENDORS",
+        "bbox": {
+            "x0": 129.59999999999997,
+            "y0": 292.98936000000003,
+            "x1": 294.35832,
+            "y1": 302.94936000000007
+        },
+        "order": 1156
+    },
+    {
+        "block_id": "55d666b0-b067-44bb-bfb8-b29e8e038401",
+        "text": "agree not to discriminate in employment and agree to abide by all anti-discrimination laws",
+        "block_type": "paragraph",
+        "page": 34,
+        "section": "1. STATE LAW REQUIRING MANDATORY COMPLIANCE BY ALL VENDORS",
+        "bbox": {
+            "x0": 129.59999999999997,
+            "y0": 327.54144,
+            "x1": 491.433852,
+            "y1": 337.50144000000006
+        },
+        "order": 1158
+    },
+    {
+        "block_id": "0c8b4cc3-b35a-45e6-8b78-182e8c6376dd",
+        "text": "including those contained within N.J.S.A. 10:2-1 through 10:2-4, N.J.S.A. 10:5-31 through 10:5-",
+        "block_type": "paragraph",
+        "page": 34,
+        "section": "1. STATE LAW REQUIRING MANDATORY COMPLIANCE BY ALL VENDORS",
+        "bbox": {
+            "x0": 129.60000000000002,
+            "y0": 339.06516000000005,
+            "x1": 517.4463840000001,
+            "y1": 349.0251600000001
+        },
+        "order": 1159
+    },
+    {
+        "block_id": "7d97c8bc-19d3-44e8-ae16-5c4a1fa28114",
+        "text": "must comply with P.L. 1975, C. 127.",
+        "block_type": "paragraph",
+        "page": 34,
+        "section": "1. STATE LAW REQUIRING MANDATORY COMPLIANCE BY ALL VENDORS",
+        "bbox": {
+            "x0": 129.60000000000008,
+            "y0": 384.90144,
+            "x1": 277.16736000000014,
+            "y1": 394.86144
+        },
+        "order": 1162
+    },
+    {
+        "block_id": "442d2bf7-355e-4f7c-99e5-da7dfb8d95dd",
+        "text": "1.7. COMPLIANCE LAWS \u2013 The vendor must comply with all local, state and federal laws, rules",
+        "block_type": "paragraph",
+        "page": 34,
+        "section": "JERSEY.",
+        "bbox": {
+            "x0": 108.0,
+            "y0": 591.23136,
+            "x1": 510.273192,
+            "y1": 602.09772
+        },
+        "order": 1176
+    },
+    {
+        "block_id": "37433169-971b-49f8-88af-bf20212d94da",
+        "text": "2.1. LIABILITY-COPYRIGHT \u2013 The Contractor shall hold and save New Jersey City University,",
+        "block_type": "paragraph",
+        "page": 34,
+        "section": "2. LIABILITES",
+        "bbox": {
+            "x0": 108.0,
+            "y0": 639.23136,
+            "x1": 512.8647839999998,
+            "y1": 650.09772
+        },
+        "order": 1179
+    },
+    {
+        "block_id": "0da4b039-5d8a-4135-8c3b-32b55507ef78",
+        "text": "2.2. INDEMNIFICATION \u2013 The contractor shall assume all risk of and agrees to indemnify, defend,",
+        "block_type": "paragraph",
+        "page": 35,
+        "section": "2. LIABILITES",
+        "bbox": {
+            "x0": 108.0,
+            "y0": 72.83136000000002,
+            "x1": 519.6863880000001,
+            "y1": 83.69772
+        },
+        "order": 1185
+    },
+    {
+        "block_id": "0e9cde7e-01f0-4463-9058-b7bddec255f8",
+        "text": "and save harmless the New Jersey City University, its officers, agents, students, servants and",
+        "block_type": "paragraph",
+        "page": 35,
+        "section": "2. LIABILITES",
+        "bbox": {
+            "x0": 129.59004000000004,
+            "y0": 85.26144,
+            "x1": 500.6896799999997,
+            "y1": 95.22144000000003
+        },
+        "order": 1186
+    },
+    {
+        "block_id": "fd1d9da3-aadc-4f63-82bc-f3e87680710d",
+        "text": "2.3. INSURANCE \u2013 The successful bidder shall secure and maintain in force for the term of the",
+        "block_type": "paragraph",
+        "page": 35,
+        "section": "2. LIABILITES",
+        "bbox": {
+            "x0": 108.0,
+            "y0": 176.27136000000007,
+            "x1": 498.59608799999967,
+            "y1": 187.13772000000006
+        },
+        "order": 1193
+    },
+    {
+        "block_id": "ee19a8e2-5326-4c52-b8ef-5cbdad93d95d",
+        "text": "contract liability insurance as provided herein. The successful bidder shall provide New Jersey",
+        "block_type": "paragraph",
+        "page": 35,
+        "section": "2. LIABILITES",
+        "bbox": {
+            "x0": 129.6,
+            "y0": 188.70144000000005,
+            "x1": 508.2941400000001,
+            "y1": 198.66144000000008
+        },
+        "order": 1194
+    },
+    {
+        "block_id": "255d2f25-5186-4398-aed9-cd5fca91cb8a",
+        "text": "general contractor and subcontractors shall also be included. The policy shall",
+        "block_type": "paragraph",
+        "page": 35,
+        "section": "2. LIABILITES",
+        "bbox": {
+            "x0": 198.00000000000003,
+            "y0": 338.3568000000001,
+            "x1": 522.0824639999997,
+            "y1": 348.3168000000001
+        },
+        "order": 1205
+    },
+    {
+        "block_id": "2e624d33-296b-41ed-9497-4ddcf43dc449",
+        "text": "owned, and hired vehicles with minimum limits of $1,000,000.00 combined",
+        "block_type": "paragraph",
+        "page": 35,
+        "section": "2. LIABILITES",
+        "bbox": {
+            "x0": 198.0,
+            "y0": 476.81471999999997,
+            "x1": 501.5379720000001,
+            "y1": 486.77472
+        },
+        "order": 1215
+    },
+    {
+        "block_id": "6e65b2c1-d60b-4688-aaa7-bc9b5ccf59b4",
+        "text": "Upon request, the successful contractor will provide certificates of such insurance to",
+        "block_type": "paragraph",
+        "page": 35,
+        "section": "2. LIABILITES",
+        "bbox": {
+            "x0": 180.0,
+            "y0": 552.77772,
+            "x1": 516.17988,
+            "y1": 562.73772
+        },
+        "order": 1219
+    },
+    {
+        "block_id": "fef1fa48-75f9-41ae-8810-bb3b003344ed",
+        "text": "Otherwise Specified in Bid Specifications)",
+        "block_type": "paragraph",
+        "page": 35,
+        "section": "2. LIABILITES",
+        "bbox": {
+            "x0": 108.0,
+            "y0": 680.62788,
+            "x1": 285.54994800000003,
+            "y1": 690.58788
+        },
+        "order": 1227
+    },
+    {
+        "block_id": "5a86cce3-6b57-4876-affe-8dd0cebc9f8f",
+        "text": "agree to permit the bids to be held for a longer time period for consideration pending issuance of",
+        "block_type": "paragraph",
+        "page": 36,
+        "section": "2. LIABILITES",
+        "bbox": {
+            "x0": 129.6,
+            "y0": 119.71307999999999,
+            "x1": 514.1556,
+            "y1": 129.67308000000003
+        },
+        "order": 1233
+    },
+    {
+        "block_id": "dcc39d05-0eac-4b91-a60e-1c31372ac22c",
+        "text": "challenging the disqualification of its bid or for challenging the University\u2019s intent to award the",
+        "block_type": "paragraph",
+        "page": 36,
+        "section": "2. LIABILITES",
+        "bbox": {
+            "x0": 129.59004,
+            "y0": 188.85540000000003,
+            "x1": 511.82695199999995,
+            "y1": 198.81540000000007
+        },
+        "order": 1238
+    },
+    {
+        "block_id": "79abfdb7-2320-4944-a68a-0e56f060d35a",
+        "text": "may include, but is not limited to, the written protest, any written response to the protest",
+        "block_type": "paragraph",
+        "page": 36,
+        "section": "2. LIABILITES",
+        "bbox": {
+            "x0": 129.59999999999997,
+            "y0": 257.70192,
+            "x1": 482.1521279999997,
+            "y1": 267.66192
+        },
+        "order": 1243
+    },
+    {
+        "block_id": "ad8fc9b9-ed84-4e9c-8275-63823e54e9fe",
+        "text": "submitted by the lowest responsible bidder, the terms, conditions and requirements of the RFP,",
+        "block_type": "paragraph",
+        "page": 36,
+        "section": "2. LIABILITES",
+        "bbox": {
+            "x0": 129.59999999999997,
+            "y0": 269.22564,
+            "x1": 509.48137199999974,
+            "y1": 279.18564000000003
+        },
+        "order": 1244
+    },
+    {
+        "block_id": "21fc5542-da0d-4913-a0dd-a24bbc6cd152",
+        "text": "written notification to the bid protest participants along with the date of the in-person",
+        "block_type": "paragraph",
+        "page": 36,
+        "section": "2. LIABILITES",
+        "bbox": {
+            "x0": 129.6,
+            "y0": 464.70516000000003,
+            "x1": 470.338572,
+            "y1": 474.66516000000007
+        },
+        "order": 1259
+    },
+    {
+        "block_id": "f6df0063-1627-4733-a896-c02b74520172",
+        "text": "following receipt of notification of the scheduling of an in-person presentation to give the",
+        "block_type": "paragraph",
+        "page": 36,
+        "section": "2. LIABILITES",
+        "bbox": {
+            "x0": 129.59999999999997,
+            "y0": 499.2763200000001,
+            "x1": 488.014584,
+            "y1": 509.23632000000015
+        },
+        "order": 1262
+    },
+    {
+        "block_id": "a50a0122-68b2-4e47-af19-0b40623f6895",
+        "text": "Following the close of the record in the bid protest (for determinations based only upon the",
+        "block_type": "paragraph",
+        "page": 36,
+        "section": "2. LIABILITES",
+        "bbox": {
+            "x0": 129.6,
+            "y0": 591.29772,
+            "x1": 494.26049999999975,
+            "y1": 601.25772
+        },
+        "order": 1269
+    },
+    {
+        "block_id": "ca2cf3ab-4386-4cc3-93c9-7b1cf1eb86ba",
+        "text": "following the bidder receipt of the \u201cNotice of Intent to Award\u201d; for determinations following an",
+        "block_type": "paragraph",
+        "page": 36,
+        "section": "2. LIABILITES",
+        "bbox": {
+            "x0": 129.59999999999997,
+            "y0": 614.22564,
+            "x1": 513.4016279999998,
+            "y1": 624.1856399999999
+        },
+        "order": 1271
+    },
+    {
+        "block_id": "a6643d9a-09ae-48c1-af22-4a2de0b5ba7f",
+        "text": "shall be provided to all bidders, and shall be appealable to the Superior Court of New Jersey,",
+        "block_type": "paragraph",
+        "page": 36,
+        "section": "2. LIABILITES",
+        "bbox": {
+            "x0": 129.6,
+            "y0": 694.73772,
+            "x1": 500.604024,
+            "y1": 704.69772
+        },
+        "order": 1278
+    },
+    {
+        "block_id": "23dea820-134a-4e6d-adb8-294feeadefcf",
+        "text": "assigned by the contractor, in whole or in part, without the prior written consent of the",
+        "block_type": "paragraph",
+        "page": 37,
+        "section": "2. LIABILITES",
+        "bbox": {
+            "x0": 129.60000000000002,
+            "y0": 98.69471999999996,
+            "x1": 474.6980639999998,
+            "y1": 108.65472
+        },
+        "order": 1282
+    },
+    {
+        "block_id": "1a1225c1-0f88-4022-b8aa-ea13a419e1dd",
+        "text": "ordered in strict accordance with conditions contained in proposal.",
+        "block_type": "paragraph",
+        "page": 37,
+        "section": "2. LIABILITES",
+        "bbox": {
+            "x0": 129.60996000000006,
+            "y0": 566.93472,
+            "x1": 394.7840040000001,
+            "y1": 576.89472
+        },
+        "order": 1309
+    },
+    {
+        "block_id": "a9338efd-7cd6-45ab-9477-363b42515549",
+        "text": "The vendor shall be responsible for the delivery of material in first class condition to the",
+        "block_type": "paragraph",
+        "page": 37,
+        "section": "2. LIABILITES",
+        "bbox": {
+            "x0": 126.0,
+            "y0": 593.57772,
+            "x1": 479.48637599999944,
+            "y1": 603.53772
+        },
+        "order": 1310
+    },
+    {
+        "block_id": "df4d4d4a-7515-4e94-8570-1570cc6e601e",
+        "text": "In the event delivery of goods or services is not made within the number of days stipulated or",
+        "block_type": "paragraph",
+        "page": 37,
+        "section": "2. LIABILITES",
+        "bbox": {
+            "x0": 126.0,
+            "y0": 659.69772,
+            "x1": 499.51294799999994,
+            "y1": 669.65772
+        },
+        "order": 1313
+    },
+    {
+        "block_id": "7a8f34af-8647-4942-95a1-9645f4c77222",
+        "text": "3.5. LIQUIDATED DAMAGES \u2013 In the event that the Contractor shall fail to comply with any of",
+        "block_type": "paragraph",
+        "page": 38,
+        "section": "2. LIABILITES",
+        "bbox": {
+            "x0": 108.0,
+            "y0": 86.27136000000007,
+            "x1": 522.9881279999998,
+            "y1": 97.13772000000006
+        },
+        "order": 1318
+    },
+    {
+        "block_id": "653f935f-ce89-4d9e-9596-87eb4446e3c4",
+        "text": "authorize the services to be performed by any available means, the difference between the actual",
+        "block_type": "paragraph",
+        "page": 38,
+        "section": "2. LIABILITES",
+        "bbox": {
+            "x0": 129.59003999999993,
+            "y0": 153.28224,
+            "x1": 522.858648,
+            "y1": 163.24224000000004
+        },
+        "order": 1323
+    },
+    {
+        "block_id": "64f05a84-d397-4c9b-ba68-2a41cceaf486",
+        "text": "defaulting Contractor.",
+        "block_type": "paragraph",
+        "page": 38,
+        "section": "2. LIABILITES",
+        "bbox": {
+            "x0": 129.59003999999993,
+            "y0": 179.79575999999997,
+            "x1": 217.39739999999995,
+            "y1": 189.75576
+        },
+        "order": 1325
+    },
+    {
+        "block_id": "e6965986-bbab-4518-97ec-856eb80390a4",
+        "text": "The Contractor will not be liable for circumstances beyond its control. However, any substantial",
+        "block_type": "paragraph",
+        "page": 38,
+        "section": "2. LIABILITES",
+        "bbox": {
+            "x0": 126.0,
+            "y0": 206.21771999999999,
+            "x1": 522.8004240000001,
+            "y1": 216.17772000000002
+        },
+        "order": 1326
+    },
+    {
+        "block_id": "a9eaa415-e2f5-4250-ac32-c3b9525f3dce",
+        "text": "service, shall entitle New Jersey City University to terminate this Agreement as for cause.",
+        "block_type": "paragraph",
+        "page": 38,
+        "section": "2. LIABILITES",
+        "bbox": {
+            "x0": 125.99999999999999,
+            "y0": 245.92823999999996,
+            "x1": 522.9348840000001,
+            "y1": 255.88824
+        },
+        "order": 1329
+    },
+    {
+        "block_id": "e22a8fa8-1782-4025-9511-941df9b92bb0",
+        "text": "be exercised by New Jersey City University with agreed upon payment of termination charges.",
+        "block_type": "paragraph",
+        "page": 38,
+        "section": "2. LIABILITES",
+        "bbox": {
+            "x0": 126.0,
+            "y0": 285.51923999999997,
+            "x1": 503.61547200000007,
+            "y1": 295.47924
+        },
+        "order": 1332
+    },
+    {
+        "block_id": "84441c20-2ff9-4d1a-9d5f-1004ab987b39",
+        "text": "3.7. MAINTENANCE OF RECORDS \u2013 The contractor shall maintain records for products and/or",
+        "block_type": "paragraph",
+        "page": 38,
+        "section": "2. LIABILITES",
+        "bbox": {
+            "x0": 108.0,
+            "y0": 349.07135999999997,
+            "x1": 511.027164,
+            "y1": 359.93772
+        },
+        "order": 1335
+    },
+    {
+        "block_id": "a6e11caf-b744-4c5f-91d1-f57387ed7812",
+        "text": "award each party shall, and shall cause its personnel, officers, agents, and representatives, to",
+        "block_type": "paragraph",
+        "page": 38,
+        "section": "2. LIABILITES",
+        "bbox": {
+            "x0": 129.59999999999997,
+            "y0": 414.29472,
+            "x1": 498.8231760000001,
+            "y1": 424.25472
+        },
+        "order": 1339
+    },
+    {
+        "block_id": "706c612a-d8fb-4650-a0e1-39cad88fc18f",
+        "text": "hold and deal with in strict confidence the other party\u2019s confidential information. NJCU\u2019s",
+        "block_type": "paragraph",
+        "page": 38,
+        "section": "2. LIABILITES",
+        "bbox": {
+            "x0": 129.59999999999997,
+            "y0": 427.61124,
+            "x1": 488.1062159999998,
+            "y1": 437.57124000000005
+        },
+        "order": 1340
+    },
+    {
+        "block_id": "3c6e7f39-c2de-4202-bb1b-4b4f6b1d9a1d",
+        "text": "not limited to, any and all technical and commercial information, market plans, strategy,",
+        "block_type": "paragraph",
+        "page": 38,
+        "section": "2. LIABILITES",
+        "bbox": {
+            "x0": 129.59999999999997,
+            "y0": 480.39924,
+            "x1": 482.71088399999974,
+            "y1": 490.35924000000006
+        },
+        "order": 1344
+    },
+    {
+        "block_id": "557e00be-8306-4398-a386-273d5e11cd31",
+        "text": "referred to as \u201cConfidential Information\u201d).",
+        "block_type": "paragraph",
+        "page": 38,
+        "section": "2. LIABILITES",
+        "bbox": {
+            "x0": 129.59999999999997,
+            "y0": 533.30676,
+            "x1": 299.725764,
+            "y1": 543.2667600000001
+        },
+        "order": 1348
+    },
+    {
+        "block_id": "ab5cf9f1-03b3-41f9-b6bb-fe648c7bdeec",
+        "text": "Contractor deems confidential. These confidentiality obligations shall not apply to any",
+        "block_type": "paragraph",
+        "page": 38,
+        "section": "2. LIABILITES",
+        "bbox": {
+            "x0": 129.59999999999997,
+            "y0": 586.2142800000001,
+            "x1": 475.8414719999997,
+            "y1": 596.1742800000001
+        },
+        "order": 1351
+    },
+    {
+        "block_id": "dfaf108c-62ce-4ebf-9fa9-f462a44079af",
+        "text": "performance of services contemplated herein, the Contractor shall not use any trademark or",
+        "block_type": "paragraph",
+        "page": 38,
+        "section": "2. LIABILITES",
+        "bbox": {
+            "x0": 129.59999999999997,
+            "y0": 652.3188000000001,
+            "x1": 495.35410799999994,
+            "y1": 662.2788
+        },
+        "order": 1356
+    },
+    {
+        "block_id": "3f946397-7dc3-40fb-af76-877177e3ad04",
+        "text": "Contractor shall not give any press release or press interview on any matter pertaining to NJCU",
+        "block_type": "paragraph",
+        "page": 38,
+        "section": "2. LIABILITES",
+        "bbox": {
+            "x0": 129.59999999999997,
+            "y0": 692.0293200000001,
+            "x1": 511.2970799999999,
+            "y1": 701.9893200000001
+        },
+        "order": 1359
+    },
+    {
+        "block_id": "6951e031-6647-4542-91bf-55ba2d315079",
+        "text": "extent necessary for the accomplishment of the work required hereunder; provided, however,",
+        "block_type": "paragraph",
+        "page": 39,
+        "section": "2. LIABILITES",
+        "bbox": {
+            "x0": 129.6,
+            "y0": 130.12523999999996,
+            "x1": 501.96954000000005,
+            "y1": 140.08524
+        },
+        "order": 1366
+    },
+    {
+        "block_id": "173e610a-9cfd-4e63-8e78-af89d6954e97",
+        "text": "the Contractor shall not disclose any such information to a third party without the prior written",
+        "block_type": "paragraph",
+        "page": 39,
+        "section": "2. LIABILITES",
+        "bbox": {
+            "x0": 129.6,
+            "y0": 143.32223999999997,
+            "x1": 508.14374399999997,
+            "y1": 153.28224
+        },
+        "order": 1367
+    },
+    {
+        "block_id": "72e0e6cd-d3c9-4873-89c0-71ac178a2663",
+        "text": "receive the full benefit of such price reduction of any undelivered purchase order and on any",
+        "block_type": "paragraph",
+        "page": 39,
+        "section": "4. TERM RELATING TO PRICE QUOTATION",
+        "bbox": {
+            "x0": 126.0,
+            "y0": 273.7742400000001,
+            "x1": 496.30383600000005,
+            "y1": 283.73424000000006
+        },
+        "order": 1373
+    },
+    {
+        "block_id": "dec85772-9c5b-4e9f-85f4-8395cbf17a97",
+        "text": "shall assume all liability and responsibility for the delivery of merchandise in good condition to",
+        "block_type": "paragraph",
+        "page": 39,
+        "section": "4. TERM RELATING TO PRICE QUOTATION",
+        "bbox": {
+            "x0": 129.6,
+            "y0": 366.40872,
+            "x1": 510.29112000000003,
+            "y1": 376.36872000000005
+        },
+        "order": 1379
+    },
+    {
+        "block_id": "68e88a92-97c2-40c5-9e33-cb9c6cef02d5",
+        "text": "shall govern.",
+        "block_type": "paragraph",
+        "page": 39,
+        "section": "4. TERM RELATING TO PRICE QUOTATION",
+        "bbox": {
+            "x0": 125.99004000000002,
+            "y0": 459.16524000000004,
+            "x1": 177.20535600000005,
+            "y1": 469.1252400000001
+        },
+        "order": 1385
+    },
+    {
+        "block_id": "ad5794a0-1526-4ffa-a80e-88f5312b7c7f",
+        "text": "will only be made against the contractor\u2019s invoice. The contractor\u2019s invoice form in duplicate",
+        "block_type": "paragraph",
+        "page": 39,
+        "section": "4. TERM RELATING TO PRICE QUOTATION",
+        "bbox": {
+            "x0": 129.59999999999997,
+            "y0": 582.17424,
+            "x1": 503.4217079999999,
+            "y1": 592.13424
+        },
+        "order": 1392
+    },
+    {
+        "block_id": "70cfefc7-a004-4bd8-b650-5d0b19a77a6c",
+        "text": "together with the original Bill of Lading receipt and other related papers must be sent to the",
+        "block_type": "paragraph",
+        "page": 39,
+        "section": "4. TERM RELATING TO PRICE QUOTATION",
+        "bbox": {
+            "x0": 129.59999999999997,
+            "y0": 595.37124,
+            "x1": 495.458688,
+            "y1": 605.33124
+        },
+        "order": 1393
+    },
+    {
+        "block_id": "bb26f0c1-5821-427c-8bc7-b7aafeb37852",
+        "text": "begins with the acceptance of the goods or services.",
+        "block_type": "paragraph",
+        "page": 40,
+        "section": "5. CASH DISCOUNTS",
+        "bbox": {
+            "x0": 129.59999999999997,
+            "y0": 116.92823999999996,
+            "x1": 335.97717600000004,
+            "y1": 126.88824
+        },
+        "order": 1403
+    },
+    {
+        "block_id": "440a0afb-0fd2-4c56-9ec2-d4ef0437fa43",
+        "text": "provide the following information:",
+        "block_type": "paragraph",
+        "page": 41,
+        "section": "DATE",
+        "bbox": {
+            "x0": 222.52999999999994,
+            "y0": 248.73199999999997,
+            "x1": 389.486,
+            "y1": 260.73199999999997
+        },
+        "order": 1412
+    }
+]

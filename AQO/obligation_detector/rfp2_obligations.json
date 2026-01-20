@@ -1,0 +1,925 @@
+[
+    {
+        "block_id": "8c2f9e68-f5c1-4b32-9435-5038c575b5e3",
+        "text": "1) Drive overnight visitation",
+        "block_type": "paragraph",
+        "page": 1,
+        "section": "REQUEST FOR PROPOSAL (RFP)",
+        "bbox": {
+            "x0": 90.00051540999995,
+            "y0": 240.01467000000002,
+            "x1": 247.70963577999993,
+            "y1": 250.99466999999993
+        },
+        "order": 8
+    },
+    {
+        "block_id": "b7252580-b0d4-4f06-bb2b-82e825762b3b",
+        "text": "2) Solidify and reinforce Monterey County as a premier tourism destination",
+        "block_type": "paragraph",
+        "page": 1,
+        "section": "REQUEST FOR PROPOSAL (RFP)",
+        "bbox": {
+            "x0": 90.00051540999995,
+            "y0": 253.394898,
+            "x1": 508.3564865399999,
+            "y1": 264.3748979999999
+        },
+        "order": 9
+    },
+    {
+        "block_id": "94bd6119-0a05-4199-8207-4a7bfe077dcd",
+        "text": "agency to work with the Marketing Communications team in planning, developing",
+        "block_type": "paragraph",
+        "page": 1,
+        "section": "REQUEST FOR PROPOSAL (RFP)",
+        "bbox": {
+            "x0": 72.00128956999993,
+            "y0": 286.094436,
+            "x1": 524.84445249,
+            "y1": 297.074436
+        },
+        "order": 11
+    },
+    {
+        "block_id": "8c6c3027-bad1-4ab1-857b-2d23b3ea975a",
+        "text": "to achieve the goals within MCCVB\u2019s strategic business plan.",
+        "block_type": "paragraph",
+        "page": 1,
+        "section": "REQUEST FOR PROPOSAL (RFP)",
+        "bbox": {
+            "x0": 72.00128956999993,
+            "y0": 312.85489199999995,
+            "x1": 407.1524857699998,
+            "y1": 323.83489199999997
+        },
+        "order": 13
+    },
+    {
+        "block_id": "e345890a-a3ba-4cc3-9535-3a73d4a0250e",
+        "text": "Included below is an RFP for those able to carry out the scope of work. All proposals",
+        "block_type": "paragraph",
+        "page": 1,
+        "section": "REQUEST FOR PROPOSAL (RFP)",
+        "bbox": {
+            "x0": 72.00128956999993,
+            "y0": 332.23459199999996,
+            "x1": 539.2348466999989,
+            "y1": 343.214592
+        },
+        "order": 14
+    },
+    {
+        "block_id": "e1e9c0ca-432f-4447-b47c-96e5424f9e2f",
+        "text": "will be carefully reviewed and evaluated based on the criteria noted. The initial",
+        "block_type": "paragraph",
+        "page": 1,
+        "section": "REQUEST FOR PROPOSAL (RFP)",
+        "bbox": {
+            "x0": 72.00128956999993,
+            "y0": 345.61481999999995,
+            "x1": 509.2562286499998,
+            "y1": 356.59481999999997
+        },
+        "order": 15
+    },
+    {
+        "block_id": "57ae6346-ba95-45dc-a90f-29a39fae7bfb",
+        "text": "engaging tourism offerings and events, as well as one of the most famous roadways",
+        "block_type": "paragraph",
+        "page": 2,
+        "section": "MCCVB \u201cABOUT US\u201d",
+        "bbox": {
+            "x0": 71.99999999999983,
+            "y0": 255.97625399999993,
+            "x1": 539.7858957699995,
+            "y1": 266.95625399999983
+        },
+        "order": 45
+    },
+    {
+        "block_id": "2f990bdf-d33f-494f-86ce-a62bfaab0f47",
+        "text": "lead us through a rebrand in the next few years as part of a larger organizational",
+        "block_type": "paragraph",
+        "page": 2,
+        "section": "MCCVB \u201cABOUT US\u201d",
+        "bbox": {
+            "x0": 71.99890409000002,
+            "y0": 509.95586399999996,
+            "x1": 522.75655028,
+            "y1": 520.935864
+        },
+        "order": 61
+    },
+    {
+        "block_id": "fb66a8d0-8e87-4d1f-92cc-2c9b786e7ea4",
+        "text": "and promotes the Monterey County product from Seaside to Soledad, Moss Landing",
+        "block_type": "paragraph",
+        "page": 2,
+        "section": "MCCVB \u201cABOUT US\u201d",
+        "bbox": {
+            "x0": 71.99890409000008,
+            "y0": 590.1768419999999,
+            "x1": 536.36775248,
+            "y1": 601.1568419999999
+        },
+        "order": 66
+    },
+    {
+        "block_id": "aadade88-aa2c-4fe4-a90e-b78c90a25683",
+        "text": "to Big Sur, Carmel-by-the-Sea to Pebble Beach and each and every life-enriching",
+        "block_type": "paragraph",
+        "page": 2,
+        "section": "MCCVB \u201cABOUT US\u201d",
+        "bbox": {
+            "x0": 71.99890409000008,
+            "y0": 603.5570699999998,
+            "x1": 522.8935390299999,
+            "y1": 614.5370699999999
+        },
+        "order": 67
+    },
+    {
+        "block_id": "f39da4f2-ce44-4c19-a40e-befa19ea8fe1",
+        "text": "interact with the Public Relations Manager and VP of Business Development for",
+        "block_type": "paragraph",
+        "page": 4,
+        "section": "10 | P a g e",
+        "bbox": {
+            "x0": 71.99999999999997,
+            "y0": 192.85557000000006,
+            "x1": 509.93988283000004,
+            "y1": 203.83556999999996
+        },
+        "order": 110
+    },
+    {
+        "block_id": "c341e789-628f-4cc3-b7bc-1e81b3ec69ad",
+        "text": "filled shortly.",
+        "block_type": "paragraph",
+        "page": 4,
+        "section": "10 | P a g e",
+        "bbox": {
+            "x0": 72.0,
+            "y0": 219.55563600000005,
+            "x1": 144.11635754999998,
+            "y1": 230.53563599999995
+        },
+        "order": 112
+    },
+    {
+        "block_id": "ada49b0f-f1e1-48f1-9f4b-4b32e37b395b",
+        "text": "works with hold the same values and commitment within their own organizations.",
+        "block_type": "paragraph",
+        "page": 4,
+        "section": "10 | P a g e",
+        "bbox": {
+            "x0": 71.99999999999997,
+            "y0": 571.637022,
+            "x1": 526.2634622799998,
+            "y1": 582.6170219999999
+        },
+        "order": 116
+    },
+    {
+        "block_id": "d5f0357d-8d1d-49e1-a38b-415f095330a3",
+        "text": "including (but not limited to):",
+        "block_type": "paragraph",
+        "page": 5,
+        "section": "SCOPE OF WORK",
+        "bbox": {
+            "x0": 72.0,
+            "y0": 158.83504800000003,
+            "x1": 236.47088506999992,
+            "y1": 169.81504799999993
+        },
+        "order": 123
+    },
+    {
+        "block_id": "d8a388af-561b-4f7a-8fab-9cd6eb8352ec",
+        "text": "\uf0b7 Integrating all aspects of marketing communication including advertising,",
+        "block_type": "paragraph",
+        "page": 5,
+        "section": "SCOPE OF WORK",
+        "bbox": {
+            "x0": 90.00141765999997,
+            "y0": 216.914856,
+            "x1": 516.5208223800001,
+            "y1": 228.00465599999995
+        },
+        "order": 126
+    },
+    {
+        "block_id": "493441a8-d7e1-49b4-bc47-2884df7f9c7d",
+        "text": "\uf0b7 Liaising with Monterey County tourism stakeholders including board",
+        "block_type": "paragraph",
+        "page": 5,
+        "section": "SCOPE OF WORK",
+        "bbox": {
+            "x0": 90.0025135699999,
+            "y0": 249.67478399999993,
+            "x1": 483.7443460999997,
+            "y1": 260.7645839999999
+        },
+        "order": 128
+    },
+    {
+        "block_id": "ce59bf55-318a-473f-9e4c-01840744f0ed",
+        "text": "\uf0b7 Targeting local, regional, national, niche and industry market segments",
+        "block_type": "paragraph",
+        "page": 5,
+        "section": "SCOPE OF WORK",
+        "bbox": {
+            "x0": 90.00251356999989,
+            "y0": 315.13534799999985,
+            "x1": 504.6181438699997,
+            "y1": 326.2251479999999
+        },
+        "order": 132
+    },
+    {
+        "block_id": "e6f4b649-076a-49c7-91f3-779b2d6f4018",
+        "text": "and efficiently execute MCCVB\u2019s marketing program, including research and",
+        "block_type": "paragraph",
+        "page": 5,
+        "section": "SCOPE OF WORK",
+        "bbox": {
+            "x0": 72.00328772999987,
+            "y0": 380.5959119999998,
+            "x1": 493.01136105999996,
+            "y1": 391.57591199999985
+        },
+        "order": 136
+    },
+    {
+        "block_id": "cbd6ed9d-8d45-4502-aa76-7364f317ce34",
+        "text": "concepting creative materials and campaign elements. Produce creative, provide",
+        "block_type": "paragraph",
+        "page": 5,
+        "section": "SCOPE OF WORK",
+        "bbox": {
+            "x0": 72.00328772999987,
+            "y0": 554.4180959999997,
+            "x1": 519.3340233499997,
+            "y1": 565.3980959999997
+        },
+        "order": 146
+    },
+    {
+        "block_id": "69509aaf-cc6b-4f06-96e6-f32965a538e1",
+        "text": "includes goals specific to the agency\u2019s scope; defined target markets, audiences",
+        "block_type": "paragraph",
+        "page": 6,
+        "section": "12 | P a g e",
+        "bbox": {
+            "x0": 72.0,
+            "y0": 192.855504,
+            "x1": 516.3367095000002,
+            "y1": 203.8355039999999
+        },
+        "order": 160
+    },
+    {
+        "block_id": "ffe35d12-fb03-4aef-a70c-6c74682bd75c",
+        "text": "guide and track workload; and measurable outcomes.",
+        "block_type": "paragraph",
+        "page": 6,
+        "section": "12 | P a g e",
+        "bbox": {
+            "x0": 71.99999999999997,
+            "y0": 219.55557,
+            "x1": 370.74287417999966,
+            "y1": 230.5355699999999
+        },
+        "order": 162
+    },
+    {
+        "block_id": "37af0b7f-d22f-43f4-a876-f5f94dc0ec72",
+        "text": "continually evolve and reach the target audience.",
+        "block_type": "paragraph",
+        "page": 6,
+        "section": "12 | P a g e",
+        "bbox": {
+            "x0": 71.99999999999991,
+            "y0": 326.53700399999985,
+            "x1": 346.19449017999995,
+            "y1": 337.5170039999999
+        },
+        "order": 169
+    },
+    {
+        "block_id": "1ed5a3cc-ef22-46a3-bc49-aecc6778e592",
+        "text": "Execute offline and online media plans with strategic and cost effective planning,",
+        "block_type": "paragraph",
+        "page": 6,
+        "section": "12 | P a g e",
+        "bbox": {
+            "x0": 71.99999999999991,
+            "y0": 353.29745999999983,
+            "x1": 520.91322966,
+            "y1": 364.27745999999985
+        },
+        "order": 170
+    },
+    {
+        "block_id": "07e57ad1-165f-48ca-af64-aaa412cf231d",
+        "text": "Work with the MCCVB to develop cooperative marketing programs to amplify the",
+        "block_type": "paragraph",
+        "page": 6,
+        "section": "12 | P a g e",
+        "bbox": {
+            "x0": 71.99999999999994,
+            "y0": 406.7579819999998,
+            "x1": 520.8014468399998,
+            "y1": 417.7379819999998
+        },
+        "order": 173
+    },
+    {
+        "block_id": "ec1d71ec-bd6f-448e-8b71-80b8f3dc0a07",
+        "text": "Continue to look for ways to evolve measurement and reporting to show the bigger",
+        "block_type": "paragraph",
+        "page": 6,
+        "section": "12 | P a g e",
+        "bbox": {
+            "x0": 71.99999999999991,
+            "y0": 553.8197099999998,
+            "x1": 534.6614206099999,
+            "y1": 564.7997099999997
+        },
+        "order": 182
+    },
+    {
+        "block_id": "71e44a8e-21be-4804-88bd-24894f88ba49",
+        "text": "paid insertions prior to placing insertions. Provide year-ahead estimated budget",
+        "block_type": "paragraph",
+        "page": 7,
+        "section": "13 | P a g e",
+        "bbox": {
+            "x0": 71.99999999999994,
+            "y0": 206.23579800000005,
+            "x1": 514.3388655699996,
+            "y1": 217.21579799999995
+        },
+        "order": 194
+    },
+    {
+        "block_id": "2070a0dd-9683-4ff2-8190-7f58270982e9",
+        "text": "Collaborate with other agencies supporting MCCVB marketing communication",
+        "block_type": "paragraph",
+        "page": 7,
+        "section": "13 | P a g e",
+        "bbox": {
+            "x0": 71.99999999999997,
+            "y0": 259.69632,
+            "x1": 501.19013739000025,
+            "y1": 270.6763199999999
+        },
+        "order": 197
+    },
+    {
+        "block_id": "dd4cba45-5235-41d7-b0c9-1776c32ff6fa",
+        "text": "adhering to ROI/KPI metrics",
+        "block_type": "paragraph",
+        "page": 7,
+        "section": "AGENCY SELECTION CRITERIA",
+        "bbox": {
+            "x0": 108.00149463,
+            "y0": 450.19494599999996,
+            "x1": 264.66073322000005,
+            "y1": 461.174946
+        },
+        "order": 208
+    },
+    {
+        "block_id": "4ac7f807-59d0-4cfd-9e43-654df914c944",
+        "text": "\u2022 Highly creative and enthusiastic people across all parts of the agency (even",
+        "block_type": "bullet",
+        "page": 7,
+        "section": "AGENCY SELECTION CRITERIA",
+        "bbox": {
+            "x0": 90.00117288,
+            "y0": 469.574646,
+            "x1": 527.2670710599999,
+            "y1": 481.004826
+        },
+        "order": 209
+    },
+    {
+        "block_id": "168cd066-9675-4558-a236-533e6938e44f",
+        "text": "\u2022 Proximity to Monterey County and availability to meet with the MCCVB team",
+        "block_type": "bullet",
+        "page": 8,
+        "section": "14 | P a g e",
+        "bbox": {
+            "x0": 90.00000000000006,
+            "y0": 178.0951560000001,
+            "x1": 532.1185876600001,
+            "y1": 189.52533600000004
+        },
+        "order": 228
+    },
+    {
+        "block_id": "ea3355a0-3f72-439d-9e2f-e940ac5ef046",
+        "text": "communicate metrics and results to the board and stakeholders.",
+        "block_type": "paragraph",
+        "page": 8,
+        "section": "MEASURING SUCCESS",
+        "bbox": {
+            "x0": 72.00109590999995,
+            "y0": 612.6178319999999,
+            "x1": 430.2507871799999,
+            "y1": 623.5978319999998
+        },
+        "order": 255
+    },
+    {
+        "block_id": "eb0a3cbb-8ed6-4702-b07c-b665860ac0b8",
+        "text": "allow for consideration of adjustments in agency scope and fees. MCCVB reserves",
+        "block_type": "paragraph",
+        "page": 9,
+        "section": "BUDGET & TERM",
+        "bbox": {
+            "x0": 72.00000000000003,
+            "y0": 351.97706999999986,
+            "x1": 525.6946849899999,
+            "y1": 362.9570699999999
+        },
+        "order": 271
+    },
+    {
+        "block_id": "5def698c-15a1-4e7f-becd-ff0a8ebfef20",
+        "text": "Please include the following sections and items within your proposal, with",
+        "block_type": "paragraph",
+        "page": 9,
+        "section": "PROPOSAL STRUCTURE AND REQUIREMENTS",
+        "bbox": {
+            "x0": 72.0,
+            "y0": 423.55482,
+            "x1": 531.96986565,
+            "y1": 434.53482
+        },
+        "order": 274
+    },
+    {
+        "block_id": "a02bd23b-d14d-43ee-86e2-664d9faed210",
+        "text": "address the following areas of opportunity:",
+        "block_type": "paragraph",
+        "page": 9,
+        "section": "PROPOSAL STRUCTURE AND REQUIREMENTS",
+        "bbox": {
+            "x0": 90.00032174999996,
+            "y0": 508.395084,
+            "x1": 328.7914393799999,
+            "y1": 519.375084
+        },
+        "order": 279
+    },
+    {
+        "block_id": "08f20e7d-633d-4780-bceb-de399fd3cae1",
+        "text": "balancing quality of life for our residents and natural environment.",
+        "block_type": "paragraph",
+        "page": 9,
+        "section": "PROPOSAL STRUCTURE AND REQUIREMENTS",
+        "bbox": {
+            "x0": 126.00096524999992,
+            "y0": 594.616632,
+            "x1": 495.3105802399996,
+            "y1": 605.5966319999999
+        },
+        "order": 285
+    },
+    {
+        "block_id": "16a09147-5430-4042-aaf5-bb12e4e1c392",
+        "text": "to include earned media in the mix as well?",
+        "block_type": "paragraph",
+        "page": 10,
+        "section": "16 | P a g e",
+        "bbox": {
+            "x0": 126.00032175000001,
+            "y0": 279.07711800000004,
+            "x1": 366.86161336999993,
+            "y1": 290.057118
+        },
+        "order": 303
+    },
+    {
+        "block_id": "a121761b-ddbc-444f-aa59-08943dad8626",
+        "block_type": "table_row",
+        "page": 10,
+        "table_index": 0,
+        "row_index": 1,
+        "order": 329,
+        "is_header": false,
+        "table_type": "general",
+        "cells": [
+            "marketing@SeeMonterey.com. Proposals must be received via email by"
+        ],
+        "cells_normalized": [
+            "marketing@SeeMonterey.com. Proposals must be received via email by"
+        ],
+        "text": "marketing@SeeMonterey.com. Proposals must be received via email by"
+    },
+    {
+        "block_id": "5efc9842-c67f-4e58-9f23-1b4a7bc39adf",
+        "block_type": "table_row",
+        "page": 10,
+        "table_index": 0,
+        "row_index": 2,
+        "order": 330,
+        "is_header": false,
+        "table_type": "general",
+        "cells": [
+            "5:00 p.m. PST on Friday, June 25."
+        ],
+        "cells_normalized": [
+            "5:00 p.m. PST on Friday, June 25."
+        ],
+        "text": "5:00 p.m. PST on Friday, June 25."
+    },
+    {
+        "block_id": "91bdf1b9-5b5c-4c8d-af23-2e04bd4a443e",
+        "text": "whether there is a desire to move forward in the selection process with",
+        "block_type": "paragraph",
+        "page": 11,
+        "section": "17 | P a g e",
+        "bbox": {
+            "x0": 72.0,
+            "y0": 139.3950480000001,
+            "x1": 466.82897525,
+            "y1": 150.375048
+        },
+        "order": 333
+    },
+    {
+        "block_id": "e798e843-99ac-4317-8a4d-25c629596874",
+        "text": "responding to the RFP and will adhere to the following terms:",
+        "block_type": "paragraph",
+        "page": 11,
+        "section": "17 | P a g e",
+        "bbox": {
+            "x0": 72.00000000000009,
+            "y0": 231.61496999999997,
+            "x1": 413.0734938400005,
+            "y1": 242.59496999999988
+        },
+        "order": 339
+    },
+    {
+        "block_id": "43b6a4d5-982f-4a87-986e-7cd7e07db9a5",
+        "text": "submitting agencies.",
+        "block_type": "paragraph",
+        "page": 11,
+        "section": "17 | P a g e",
+        "bbox": {
+            "x0": 108.00032174999996,
+            "y0": 363.91534199999995,
+            "x1": 222.55908178,
+            "y1": 374.89534199999997
+        },
+        "order": 348
+    },
+    {
+        "block_id": "2a8df6c8-7e51-4709-86f7-577627b553b9",
+        "text": "altogether cancel at any point and for any reason without any liability to",
+        "block_type": "paragraph",
+        "page": 11,
+        "section": "17 | P a g e",
+        "bbox": {
+            "x0": 108.00032174999996,
+            "y0": 396.61487999999997,
+            "x1": 509.0321476000001,
+            "y1": 407.59488
+        },
+        "order": 350
+    },
+    {
+        "block_id": "71960537-97af-49eb-886f-b26c83edf1d6",
+        "text": "submitting parties.",
+        "block_type": "paragraph",
+        "page": 11,
+        "section": "17 | P a g e",
+        "bbox": {
+            "x0": 108.00032174999998,
+            "y0": 409.99510799999996,
+            "x1": 212.33095375,
+            "y1": 420.975108
+        },
+        "order": 351
+    },
+    {
+        "block_id": "81c2e0b5-8cad-4bf1-b7c4-80b86950b9a1",
+        "text": "found to be untruthful or otherwise a misrepresentation will automatically",
+        "block_type": "paragraph",
+        "page": 11,
+        "section": "17 | P a g e",
+        "bbox": {
+            "x0": 108.00032174999996,
+            "y0": 442.75503599999996,
+            "x1": 517.1714711699998,
+            "y1": 453.735036
+        },
+        "order": 353
+    },
+    {
+        "block_id": "7b2bdcd3-a846-4667-b2a6-001bdd7645a7",
+        "text": "disqualify the submitting agency. In addition, should untruths or",
+        "block_type": "paragraph",
+        "page": 11,
+        "section": "17 | P a g e",
+        "bbox": {
+            "x0": 108.00032174999996,
+            "y0": 456.13526399999995,
+            "x1": 465.6889070999994,
+            "y1": 467.11526399999997
+        },
+        "order": 354
+    },
+    {
+        "block_id": "aa250bad-00f9-4fb0-8291-fe368e27b3bb",
+        "text": "and shall not be shared with outside parties.",
+        "block_type": "paragraph",
+        "page": 11,
+        "section": "17 | P a g e",
+        "bbox": {
+            "x0": 108.0003217499999,
+            "y0": 528.9754859999999,
+            "x1": 354.7608968999998,
+            "y1": 539.955486
+        },
+        "order": 359
+    },
+    {
+        "block_id": "d3784368-36ac-48bd-9931-5f9d80e0d2ec",
+        "text": "provide participating agencies notification of such adjustments.",
+        "block_type": "paragraph",
+        "page": 11,
+        "section": "TIMELINE",
+        "bbox": {
+            "x0": 72.00000000000003,
+            "y0": 619.875176,
+            "x1": 422.84791513,
+            "y1": 630.855176
+        },
+        "order": 363
+    },
+    {
+        "block_id": "d0d480b5-31be-4f48-893a-fa39debd9416",
+        "text": "have any questions or need additional information, please direct your inquiries to",
+        "block_type": "paragraph",
+        "page": 13,
+        "section": "A. HELPFUL LINKS",
+        "bbox": {
+            "x0": 85.50051528999998,
+            "y0": 178.21527600000002,
+            "x1": 536.4696721100001,
+            "y1": 189.19527599999992
+        },
+        "order": 378
+    },
+    {
+        "block_id": "185e5e55-11cf-4a7b-947d-fd87242f7695",
+        "text": "Score",
+        "block_type": "paragraph",
+        "page": 14,
+        "section": "B. PROPOSAL EVALUATION SCORECARD",
+        "bbox": {
+            "x0": 483.3005025499999,
+            "y0": 226.095324,
+            "x1": 514.4396892899999,
+            "y1": 237.0753239999999
+        },
+        "order": 394
+    },
+    {
+        "block_id": "5d37346f-649d-472f-9cf8-c95b6f410895",
+        "block_type": "table_row",
+        "page": 14,
+        "table_index": 0,
+        "row_index": 1,
+        "order": 413,
+        "is_header": false,
+        "table_type": "scoring",
+        "cells": [
+            "Overall Agency Experience",
+            "10",
+            ""
+        ],
+        "cells_normalized": [
+            "Overall Agency Experience",
+            "10",
+            ""
+        ],
+        "text": "Overall Agency Experience | 10 | "
+    },
+    {
+        "block_id": "19f347ad-3b53-4bdb-876a-2ef6a0944e89",
+        "block_type": "table_row",
+        "page": 14,
+        "table_index": 0,
+        "row_index": 2,
+        "order": 414,
+        "is_header": false,
+        "table_type": "scoring",
+        "cells": [
+            "Agency history, capabilities, related experience, examples\nof past work, and other items outlined in the RFP.",
+            "",
+            ""
+        ],
+        "cells_normalized": [
+            "Agency history, capabilities, related experience, examples of past work, and other items outlined in the RFP.",
+            "",
+            ""
+        ],
+        "text": "Agency history, capabilities, related experience, examples\nof past work, and other items outlined in the RFP. |  | "
+    },
+    {
+        "block_id": "058fbf15-b848-4714-b2f4-f59f1ba6a887",
+        "block_type": "table_row",
+        "page": 14,
+        "table_index": 0,
+        "row_index": 3,
+        "order": 415,
+        "is_header": false,
+        "table_type": "scoring",
+        "cells": [
+            "Scope of Work",
+            "15",
+            ""
+        ],
+        "cells_normalized": [
+            "Scope of Work",
+            "15",
+            ""
+        ],
+        "text": "Scope of Work | 15 | "
+    },
+    {
+        "block_id": "7d61b832-da37-431d-9edb-1507ca6a31b9",
+        "block_type": "table_row",
+        "page": 14,
+        "table_index": 0,
+        "row_index": 4,
+        "order": 416,
+        "is_header": false,
+        "table_type": "scoring",
+        "cells": [
+            "Quality of proposal, details of strategies and tactics,\ncreativity, ROI/measurement, etc.",
+            "",
+            ""
+        ],
+        "cells_normalized": [
+            "Quality of proposal, details of strategies and tactics, creativity, ROI/measurement, etc.",
+            "",
+            ""
+        ],
+        "text": "Quality of proposal, details of strategies and tactics,\ncreativity, ROI/measurement, etc. |  | "
+    },
+    {
+        "block_id": "dbaa18cd-2601-4413-981d-a961813f94a6",
+        "block_type": "table_row",
+        "page": 14,
+        "table_index": 0,
+        "row_index": 5,
+        "order": 417,
+        "is_header": false,
+        "table_type": "scoring",
+        "cells": [
+            "Team Qualifications",
+            "10",
+            ""
+        ],
+        "cells_normalized": [
+            "Team Qualifications",
+            "10",
+            ""
+        ],
+        "text": "Team Qualifications | 10 | "
+    },
+    {
+        "block_id": "0cd0f2cf-6a65-4394-bd5e-bd50ced706e2",
+        "block_type": "table_row",
+        "page": 14,
+        "table_index": 0,
+        "row_index": 6,
+        "order": 418,
+        "is_header": false,
+        "table_type": "scoring",
+        "cells": [
+            "Account team structure, qualifications, experience, and\ncreativity of agency leadership, account team, and staff.",
+            "",
+            ""
+        ],
+        "cells_normalized": [
+            "Account team structure, qualifications, experience, and creativity of agency leadership, account team, and staff.",
+            "",
+            ""
+        ],
+        "text": "Account team structure, qualifications, experience, and\ncreativity of agency leadership, account team, and staff. |  | "
+    },
+    {
+        "block_id": "f1b57232-6ee4-4f50-a186-098cd4187bb4",
+        "block_type": "table_row",
+        "page": 14,
+        "table_index": 0,
+        "row_index": 7,
+        "order": 419,
+        "is_header": false,
+        "table_type": "scoring",
+        "cells": [
+            "Familiarity with Monterey County & MCCVB",
+            "5",
+            ""
+        ],
+        "cells_normalized": [
+            "Familiarity with Monterey County & MCCVB",
+            "5",
+            ""
+        ],
+        "text": "Familiarity with Monterey County & MCCVB | 5 | "
+    },
+    {
+        "block_id": "39b64106-48a6-4d4e-924b-ecc09c7bd342",
+        "block_type": "table_row",
+        "page": 14,
+        "table_index": 0,
+        "row_index": 8,
+        "order": 420,
+        "is_header": false,
+        "table_type": "scoring",
+        "cells": [
+            "Agency\u2019s understanding of the destination and\ndemonstration of knowledge within the proposal;\norganizational culture fit.",
+            "",
+            ""
+        ],
+        "cells_normalized": [
+            "Agency\u2019s understanding of the destination and demonstration of knowledge within the proposal; organizational culture fit.",
+            "",
+            ""
+        ],
+        "text": "Agency\u2019s understanding of the destination and\ndemonstration of knowledge within the proposal;\norganizational culture fit. |  | "
+    },
+    {
+        "block_id": "053c2160-0e1b-41da-b456-8c94d5f83419",
+        "block_type": "table_row",
+        "page": 14,
+        "table_index": 0,
+        "row_index": 9,
+        "order": 421,
+        "is_header": false,
+        "table_type": "scoring",
+        "cells": [
+            "Budget",
+            "10",
+            ""
+        ],
+        "cells_normalized": [
+            "Budget",
+            "10",
+            ""
+        ],
+        "text": "Budget | 10 | "
+    },
+    {
+        "block_id": "420b36cb-30d5-44d0-ab18-49ef1e5b249c",
+        "block_type": "table_row",
+        "page": 14,
+        "table_index": 0,
+        "row_index": 10,
+        "order": 422,
+        "is_header": false,
+        "table_type": "scoring",
+        "cells": [
+            "Reasonable and appropriate fees for outlined scope of\nwork.",
+            "",
+            ""
+        ],
+        "cells_normalized": [
+            "Reasonable and appropriate fees for outlined scope of work.",
+            "",
+            ""
+        ],
+        "text": "Reasonable and appropriate fees for outlined scope of\nwork. |  | "
+    },
+    {
+        "block_id": "7e1fd177-f1b2-4752-ade8-c5b39d3446a2",
+        "block_type": "table_row",
+        "page": 14,
+        "table_index": 0,
+        "row_index": 11,
+        "order": 423,
+        "is_header": false,
+        "table_type": "scoring",
+        "cells": [
+            "TOTAL",
+            "50",
+            ""
+        ],
+        "cells_normalized": [
+            "TOTAL",
+            "50",
+            ""
+        ],
+        "text": "TOTAL | 50 | "
+    }
+]
